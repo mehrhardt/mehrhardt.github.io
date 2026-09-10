@@ -266,6 +266,22 @@ table th {
   display: block;
 }
 
+
+.group-grid {
+  display: grid;
+  grid-template-columns: 1fr 400px;
+  gap: 2.5rem;
+  align-items: start;
+  margin-bottom: 1.5rem;
+}
+
+.group-photo {
+  width: 100%;
+  border-radius: var(--radius);
+  box-shadow: 0 2px 12px rgba(0,0,0,0.12);
+  display: block;
+}
+
 .intro-contact {
   width: 100%;
   font-size: 0.9rem;
@@ -285,9 +301,13 @@ table th {
   }
   .intro-photo { width: 110px; flex-shrink: 0; }
   .intro-contact { flex: 1; }
-  .group-section {
+}
+
+@media (max-width: 900px) {
+  .group-grid {
     grid-template-columns: 1fr;
   }
+  .group-photo { width: 400px; flex-shrink: 0; }
 }
 
 /* ---------- Group section layout ---------- */
