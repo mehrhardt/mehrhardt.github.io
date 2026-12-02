@@ -10,7 +10,7 @@ Builds index.html from the content files and the page template:
     src/news-archive-toggle.js     opening and closing the news archive
 
 Publications and presentations come from the BibTeX files via build_publications.py.
-If those files cannot be read (for example because OneDrive is not available), the
+If those files cannot be read (for example because the CV folder is not available), the
 lists from the previous build in generated/ are used instead.
 
 Usage (from the site folder):
@@ -58,7 +58,6 @@ MOVED_FILES = {
     "data/20170830_Ehrhardt.pdf": "data/posters/201708_Cambridge_Ehrhardt.pdf",
     "data/201902_Ehrhardt.pdf": "data/posters/201902_RUH_Ehrhardt.pdf",
     "data/posters/202301_Ehrhardt_ICMS.pdf": "data/posters/202301_ICMS_Ehrhardt.pdf",
-    "data/2014_05_Abstract_IPMS2014_Ehrhardt.pdf": None,  # None = file deleted; its [link] is dropped
     "data/slides/202606_SciCADE_Edinburgh.pdf": "data/slides/202606_SciCADE_Ehrhardt.pdf",
 }
 SITE_URL = "https://mehrhardt.github.io/"

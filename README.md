@@ -15,7 +15,7 @@ Personal academic website, served by GitHub Pages from `index.html`.
 | Employment, education, link to the full CV | `data/content/cv.yaml` |
 | Teaching | `data/content/teaching.yaml` |
 | Useful links | `data/content/links.yaml` |
-| Publications and presentations | the BibTeX files and `cv.tex` in OneDrive (see `src/build_publications.py`) |
+| Publications and presentations | the CV in `/Users/me549/claude/cv/latex`: `cv.tex`, `data/categories.tex` (which entries are listed) and `data/bib/*.bib` (see `CV_DIR` in `src/build_publications.py`) |
 | Page structure (sections, order, headings) | `src/index.html` |
 | Look (fonts, colours, spacing) | `src/page-style.css` |
 | Behaviour (opening and closing the news archive) | `src/news-archive-toggle.js` |

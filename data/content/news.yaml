@@ -11,6 +11,18 @@ items:
     creating valuable opportunities to discuss the impact of mathematics across areas such as AI, data
     science, health, energy and security. We engaged with MPs, peers and policy staff, demonstrating how
     sustained investment in mathematical research benefits the UK.
+- date: 10/2026
+  text: 'New preprint! Many problems in imaging and machine learning are nonconvex: their landscape is
+    full of hills and valleys in which algorithms can get stuck. In [Taming Nonconvexity with Epigraph Lifting](https://arxiv.org/abs/2610.16429)
+    we look at how lifting such problems into a higher-dimensional space can make them easier to handle.
+    This is joint work with Clara Lage (Lyon, France) and [Hok Shing Wong (Munich, Germany)](https://maths4dl.ac.uk/team-member/hok-shing-wong).'
+- date: 09/2026
+  text: 'When should people with axial spondyloarthritis, an inflammatory arthritis of the spine, start
+    targeted therapy? Looking at how patients respond to treatment over time, we found four distinct patterns,
+    and they point towards starting treatment earlier. We presented this as a poster (*Four distinct targeted
+    therapy response trajectories in axial spondyloarthritis: evidence for earlier treatment initiation*)
+    at the [15th International Congress on Spondyloarthritides](https://spa-congress.org/sites/default/files/Spondylo_FinalProg_Spread.pdf)
+    in Ghent, Belgium. This is joint work with Dan Burrows (IMI, Bath, UK), Rosie Barnett and Raj Sengupta (both RUH Bath, UK).'
 - date: 09/2026
   text: 'Congratulations to Clara Hawkins, PhD student in our group, for winning the second prize in the poster
     competition at the 5th IMA Conference on Inverse Problems: From Theory to Application in London.'
@@ -21,13 +33,17 @@ items:
     [Daniel Deidda](https://www.npl.co.uk/people/daniel-deidda) (NPL) and
     [Xavier Loizeau](https://www.linkedin.com/in/xavier-loizeau-phd-8043441b9/) (NPL).
 - date: 06/2026
-  text: 'Paper published: Our paper on [Efficient Gradient-Based Methods for Bilevel Learning via Recycling
-    Krylov Subspaces](https://doi.org/10.1137/24M1716884) has been published in SIAM Scientific Computing.
+  text: 'New paper out! Bilevel learning tunes an image reconstruction method by reconstructing images
+    over and over and checking how good they are, which means solving many very similar systems of equations.
+    In [Efficient Gradient-Based Methods for Bilevel Learning via Recycling Krylov Subspaces](https://doi.org/10.1137/24M1716884),
+    now published in SIAM Scientific Computing, we save time by reusing (recycling) work from earlier solves.
     This is joint work with [Seb Scott (Wuerzburg, Germany)](https://s-j-scott.github.io/) and [Silvia
     Gazzola (Pisa, Italy)](https://sites.google.com/view/silviaspersonalwebpage/silvias-homepage).'
 - date: 06/2026
-  text: 'Paper published: Our paper on [A Primal-Dual Algorithm for Image Reconstruction with Input-Convex
-    Neural Network Regularizers](https://doi.org/10.1137/25M1751839) has been published in SIAM Imaging.
+  text: 'New paper out! Neural networks can learn what realistic images look like, but reconstruction
+    methods that use them can be hard to trust. In [A Primal-Dual Algorithm for Image Reconstruction with
+    Input-Convex Neural Network Regularizers](https://doi.org/10.1137/25M1751839), now published in SIAM
+    Imaging, we use networks that are convex by design and develop an algorithm to reconstruct images with them.
     This is joint work with [Hok Shing Wong](https://maths4dl.ac.uk/team-member/hok-shing-wong) and [Subhadip
     Mukherjee (Kharagpur, India)](https://sites.google.com/view/subhadip-mukherjee/home).'
 - date: 03/2026
@@ -40,8 +56,10 @@ items:
   text: Congratulations to Hok Shing Wong (postdoc) and Patrick Fahy (PhD student) from our group for becoming first and
     second, respectively, in the [2nd PET Image Reconstruction Challenge](https://github.com/SyneRBI/PETRIC2/wiki/Awards-and-results).
 - date: 02/2026
-  text: 'Paper published: Our paper on [Neural Fields for Highly Accelerated 2D Cine Phase Contrast MRI](https://doi.org/10.1002/advs.202519788)
-    has been published in Advanced Science. This is joint work with [Pablo Arratia (Heriot-Watt, UK)](https://www.linkedin.com/in/pablo-arratia-lopez-401763133/),
+  text: 'New paper out! Phase contrast MRI lets doctors watch blood flowing through the heart, but the
+    scans are slow. In [Neural Fields for Highly Accelerated 2D Cine Phase Contrast MRI](https://doi.org/10.1002/advs.202519788),
+    now published in Advanced Science, we use neural fields to reconstruct these movies from far fewer measurements,
+    which makes much faster scans possible. This is joint work with [Pablo Arratia (Heriot-Watt, UK)](https://www.linkedin.com/in/pablo-arratia-lopez-401763133/),
     [Carola-Bibiane Schönlieb](https://www.damtp.cam.ac.uk/person/cbs31), [Martin Graves](https://www.linkedin.com/in/martin-john-graves/?originalSubdomain=uk),
     [Mary McLean](https://radiology.medschl.cam.ac.uk/about-us/departmental-staff/research-staff/dr-mary-mclean/)
     (all Cambridge, UK), [Carolin Pirkl](https://scholar.google.com/citations?user=gPyyXOwAAAAJ&hl=en),

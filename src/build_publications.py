@@ -13,14 +13,16 @@ Usage (from the site folder; python src/build.py also runs this):
 import html
 import pathlib
 import re
+import unicodedata
 
 import bibtexparser
 from bibtexparser.bparser import BibTexParser
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent  # the site folder
 LOCAL_BIB_DIR = ROOT / "data" / "bib"
-LEGACY_BIB_DIR = pathlib.Path("/Users/me549/Library/CloudStorage/OneDrive-UniversityofBath/MyOneDrive/personal/cv/latex/bib")
-CV_TEX_FILE = pathlib.Path("/Users/me549/Library/CloudStorage/OneDrive-UniversityofBath/MyOneDrive/personal/cv/latex/cv.tex")
+CV_DIR = pathlib.Path("/Users/me549/claude/cv/latex")  # the LaTeX CV: cv.tex and data/bib/*.bib
+CV_TEX_FILE = CV_DIR / "cv.tex"
+CV_BIB_DIR = CV_DIR / "data" / "bib"
 PUBLICATIONS_OUTPUT_FILE = ROOT / "generated" / "publications.html"
 PRESENTATIONS_OUTPUT_FILE = ROOT / "generated" / "presentations.html"
 
@@ -35,26 +37,44 @@ PRESENTATION_SECTION_FILES = {
     "Poster Presentations": ["posters.bib"],
 }
 
+# LaTeX accent commands and the Unicode combining mark each one adds to its letter.
+_ACCENT_MARKS = {
+    "'": "\u0301", "`": "\u0300", "^": "\u0302", '"': "\u0308", "~": "\u0303",
+    "=": "\u0304", ".": "\u0307",
+    "u": "\u0306", "v": "\u030C", "H": "\u030B", "c": "\u0327", "k": "\u0328",
+    "r": "\u030A", "d": "\u0323", "b": "\u0331",
+}
+_ACCENT_BASE = r"(\\[ij](?![A-Za-z])|[A-Za-z])"
+# \'e, \'{e}, {\'e}, \'{\i}; one or two backslashes, as both occur in the BibTeX files.
+_SYMBOL_ACCENT_RE = re.compile(
+    r"\\{1,2}([" + re.escape("'`^\"~=.") + r"])\s*(?:\{\s*" + _ACCENT_BASE + r"\s*\}|" + _ACCENT_BASE + r")"
+)
+# \v{s}, \v s, \c{c}: letter commands need braces or a space, so \vspace or \url are untouched.
+_LETTER_ACCENT_RE = re.compile(
+    r"\\{1,2}([uvHckrdb])(?:\s*\{\s*" + _ACCENT_BASE + r"\s*\}|\s+" + _ACCENT_BASE + r")"
+)
+_SPECIAL_LETTERS = {
+    "ss": "ß", "ae": "æ", "AE": "Æ", "oe": "œ", "OE": "Œ", "aa": "å", "AA": "Å",
+    "o": "ø", "O": "Ø", "l": "ł", "L": "Ł",
+}
+_SPECIAL_LETTER_RE = re.compile(
+    r"\\{1,2}(" + "|".join(sorted(_SPECIAL_LETTERS, key=len, reverse=True)) + r")(?![A-Za-z])(?:\{\}|\s)?"
+)
+
+
+def _accented(match: re.Match) -> str:
+    base = match.group(2) or match.group(3)
+    base = base[-1] if base.startswith("\\") else base  # \i and \j are dotless i and j
+    return unicodedata.normalize("NFC", base + _ACCENT_MARKS[match.group(1)])
+
+
+def latex_accents_to_unicode(value: str) -> str:
+    out = _SYMBOL_ACCENT_RE.sub(_accented, value)
+    out = _LETTER_ACCENT_RE.sub(_accented, out)
+    return _SPECIAL_LETTER_RE.sub(lambda m: _SPECIAL_LETTERS[m.group(1)], out)
+
+
 _LATEX_CHAR = [
-    (r'{\\"u}', 'ü'), (r'\\"u', 'ü'), (r'{\"u}', 'ü'), (r'\"u', 'ü'),
-    (r'{\\"U}', 'Ü'), (r'\\"U', 'Ü'), (r'{\"U}', 'Ü'), (r'\"U', 'Ü'),
-    (r'{\\"o}', 'ö'), (r'\\"o', 'ö'), (r'{\"o}', 'ö'), (r'\"o', 'ö'),
-    (r'{\\"O}', 'Ö'), (r'\\"O', 'Ö'), (r'{\"O}', 'Ö'), (r'\"O', 'Ö'),
-    (r'{\\"a}', 'ä'), (r'\\"a', 'ä'), (r'{\"a}', 'ä'), (r'\"a', 'ä'),
-    (r"{\\'e}", 'é'), (r"\\'{e}", 'é'), (r"{\\'E}", 'É'),
-    (r"{\\'o}", 'ó'), (r"\\'{o}", 'ó'),
-    (r"{\\'a}", 'á'), (r"\\'{a}", 'á'),
-    (r"{\\'i}", 'í'), (r"\\'{i}", 'í'),
-    (r"{\\v{z}}", 'ž'), (r"\\v{Z}", 'Ž'), (r"\\v{z}", 'ž'),
-    (r"{\\v{S}}", 'Š'), (r"\\v{s}", 'š'),
-    (r"{\\v{Z}}", 'Ž'),
-    (r"{\\'n}", 'ń'), (r"\\'{n}", 'ń'),
-    (r"\\~{n}", 'ñ'), (r"{\\~n}", 'ñ'),
-    (r"\\~u", 'ũ'), (r"{\\~u}", 'ũ'), (r"\~u", 'ũ'), (r"{\~u}", 'ũ'),
-    (r"\\~U", 'Ũ'), (r"{\\~U}", 'Ũ'), (r"\~U", 'Ũ'), (r"{\~U}", 'Ũ'),
-    (r"{\\'c}", 'ć'),
-    (r"\\c{c}", 'ç'), (r"{\\c{c}}", 'ç'),
-    (r"{\\ss}", 'ß'), (r"\\ss", 'ß'),
     (r"\\&", '&'), (r"\&", '&'),
     (r"\\#", '#'),
     (r"\\%", '%'),
@@ -65,21 +85,36 @@ _BADGE_LABELS = {"print", "preprint", "code", "slides", "poster", "video", "abst
 
 
 def resolve_bib_dir() -> pathlib.Path:
-    for candidate in (LOCAL_BIB_DIR, LEGACY_BIB_DIR):
+    for candidate in (LOCAL_BIB_DIR, CV_BIB_DIR):
         if candidate.exists():
             return candidate
     raise FileNotFoundError(
-        f"Could not find a BibTeX directory. Checked: {LOCAL_BIB_DIR} and {LEGACY_BIB_DIR}"
+        f"Could not find a BibTeX directory. Checked: {LOCAL_BIB_DIR} and {CV_BIB_DIR}"
     )
 
 
 BIB_DIR = resolve_bib_dir()
 
 
+def read_tex_with_inputs(path: pathlib.Path) -> str:
+    """Read a .tex file with each \\input{...} replaced by that file's text."""
+    if not path.exists():
+        raise FileNotFoundError(f"Could not find CV source file: {path}")
+    text = re.sub(r"(?<!\\)%.*", "", path.read_text(encoding="utf-8"))  # drop comments
+
+    def expand(match: re.Match) -> str:
+        name = match.group(1).strip()
+        child = CV_DIR / (name if name.endswith(".tex") else name + ".tex")
+        return read_tex_with_inputs(child)
+
+    return re.sub(r"\\input\{([^}]+)\}", expand, text)
+
+
+CV_TEXT = read_tex_with_inputs(CV_TEX_FILE)
+
+
 def parse_cv_categories() -> dict[str, list[str]]:
-    if not CV_TEX_FILE.exists():
-        raise FileNotFoundError(f"Could not find CV source file: {CV_TEX_FILE}")
-    text = CV_TEX_FILE.read_text(encoding="utf-8")
+    text = CV_TEXT
     categories: dict[str, list[str]] = {}
     for name in ("peerreviewed", "preprints", "misc", "conferences", "posters"):
         match = re.search(rf"\\addtocategory\{{{name}\}}\{{([^}}]*)\}}", text, re.S)
@@ -93,8 +128,7 @@ CV_CATEGORIES = parse_cv_categories()
 
 
 def parse_cv_bib_resources() -> list[str]:
-    text = CV_TEX_FILE.read_text(encoding="utf-8")
-    resources = re.findall(r"\\addbibresource\{bib/([^}]+)\}", text)
+    resources = re.findall(r"\\addbibresource\{(?:[^}]*/)?([^}/]+)\}", CV_TEXT)
     if not resources:
         raise ValueError(f"Could not find \\addbibresource entries in {CV_TEX_FILE}")
     return resources
@@ -106,7 +140,7 @@ CV_BIB_RESOURCES = parse_cv_bib_resources()
 def latex_to_plain(value: str) -> str:
     if not value:
         return value
-    out = value
+    out = latex_accents_to_unicode(value)
     for latex, char in _LATEX_CHAR:
         out = out.replace(latex, char)
     out = re.sub(r"(?<!\\)~", " ", out).replace("$", "")
