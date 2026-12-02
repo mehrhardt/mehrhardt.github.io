@@ -1,0 +1,685 @@
+# Newest first. Items dated before `archive_before` go into the collapsed news archive.
+# Text uses Markdown: [link text](https://...), **bold**, *italic*.
+
+archive_before: 2026
+items:
+- date: 11/2026
+  text: As part of the Campaign for Mathematical Sciences (CaMS) Parliamentary Expo during Maths Week,
+    a team from Bath and Cambridge (Aengus Roberts, Chris Budd, Tram Thi Ngoc Nguyen and myself) visited
+    the House of Commons to showcase how mathematical sciences drive innovation, economic growth and evidence-based
+    policymaking. The event brought together researchers, educators, industry representatives and parliamentarians,
+    creating valuable opportunities to discuss the impact of mathematics across areas such as AI, data
+    science, health, energy and security. We engaged with MPs, peers and policy staff, demonstrating how
+    sustained investment in mathematical research benefits the UK.
+- date: 09/2026
+  text: 'Congratulations to Clara Hawkins, PhD student in our group, for winning the second prize in the poster
+    competition at the 5th IMA Conference on Inverse Problems: From Theory to Application in London.'
+- date: 09/2026
+  text: A warm welcome to [Myla Jeyagugan](https://samba.ac.uk/student/myla-jeyagugan-she-her/), who joined
+    our group in September as a PhD student in [SAMBa](https://samba.ac.uk/). Myla is co-supervised by
+    [Audrey Repetti](https://hw.ac.uk/profiles/uk/school/macs/faculty/audrey-repetti) (Heriot-Watt),
+    [Daniel Deidda](https://www.npl.co.uk/people/daniel-deidda) (NPL) and
+    [Xavier Loizeau](https://www.linkedin.com/in/xavier-loizeau-phd-8043441b9/) (NPL).
+- date: 06/2026
+  text: 'Paper published: Our paper on [Efficient Gradient-Based Methods for Bilevel Learning via Recycling
+    Krylov Subspaces](https://doi.org/10.1137/24M1716884) has been published in SIAM Scientific Computing.
+    This is joint work with [Seb Scott (Wuerzburg, Germany)](https://s-j-scott.github.io/) and [Silvia
+    Gazzola (Pisa, Italy)](https://sites.google.com/view/silviaspersonalwebpage/silvias-homepage).'
+- date: 06/2026
+  text: 'Paper published: Our paper on [A Primal-Dual Algorithm for Image Reconstruction with Input-Convex
+    Neural Network Regularizers](https://doi.org/10.1137/25M1751839) has been published in SIAM Imaging.
+    This is joint work with [Hok Shing Wong](https://maths4dl.ac.uk/team-member/hok-shing-wong) and [Subhadip
+    Mukherjee (Kharagpur, India)](https://sites.google.com/view/subhadip-mukherjee/home).'
+- date: 03/2026
+  text: Next step in my academic career. I just got promoted to Full Professor :)
+- date: 03/2026
+  text: Congratulations to Clara Hawkins, PhD student in our group, for winning two best poster prizes at the Symposium
+    on AI and Reconstruction for Biomedical Imaging at King’s College London and the Core Imaging Library
+    User Meeting.
+- date: 03/2026
+  text: Congratulations to Hok Shing Wong (postdoc) and Patrick Fahy (PhD student) from our group for becoming first and
+    second, respectively, in the [2nd PET Image Reconstruction Challenge](https://github.com/SyneRBI/PETRIC2/wiki/Awards-and-results).
+- date: 02/2026
+  text: 'Paper published: Our paper on [Neural Fields for Highly Accelerated 2D Cine Phase Contrast MRI](https://doi.org/10.1002/advs.202519788)
+    has been published in Advanced Science. This is joint work with [Pablo Arratia (Heriot-Watt, UK)](https://www.linkedin.com/in/pablo-arratia-lopez-401763133/),
+    [Carola-Bibiane Schönlieb](https://www.damtp.cam.ac.uk/person/cbs31), [Martin Graves](https://www.linkedin.com/in/martin-john-graves/?originalSubdomain=uk),
+    [Mary McLean](https://radiology.medschl.cam.ac.uk/about-us/departmental-staff/research-staff/dr-mary-mclean/)
+    (all Cambridge, UK), [Carolin Pirkl](https://scholar.google.com/citations?user=gPyyXOwAAAAJ&hl=en),
+    [Florian Wiesinger](https://www.linkedin.com/in/florian-wiesinger-478694159/?originalSubdomain=de),
+    [Timo Schirmer](https://www.linkedin.com/in/timo-schirmer-a39b3625/?originalSubdomain=de) (all GE
+    HealthCare, Germany).'
+- date: 01/2026
+  text: Interested doing a PhD with me? [Matt Nunes](https://people.bath.ac.uk/man54/homepage.html) and
+    I are looking for excellent candidates work on [AI for hyperspectral imaging.](https://www.findaphd.com/phds/project/spatial-artificial-intelligence-for-hyperspectral-image-analysis/?p194097)
+- date: 12/2025
+  text: Congratulations to [Pablo Arratia](https://scholar.google.com/citations?user=catRFYwAAAAJ&hl=es)
+    for completing his PhD!
+- date: 12/2025
+  text: 'New preprint: [PET Rapid Image Reconstruction Challenge (PETRIC)](https://arxiv.org/abs/2511.22566).
+    In this paper we describe our experiences and the results of the first PET rapid image reconstruction
+    challenge [PETRIC](https://www.ccpsynerbi.ac.uk/events/petric/). If you find this interesting, we
+    are currently holding its second version [PETRIC2](https://www.ccpsynerbi.ac.uk/events/petric2/) with
+    a closing date of 15 February.'
+- date: 11/2025
+  text: I am looking for excellent candidates to join our team as a PhD student to work on [Bayesian Uncertainty
+    Quantification for PET Imaging](https://www.findaphd.com/phds/project/bayesian-uncertainty-quantification-for-pet-imaging/?p188608).
+- date: 11/2025
+  text: 'New preprint: [Bilevel Learning via Inexact Stochastic Gradient Descent](https://arxiv.org/abs/2511.06774).
+    Joint work with [Mohammad Sadegh Salehi](https://mohammadsadeghsalehi.github.io), [Subhadip Mukherjee
+    (Kharagpur, India)](https://sites.google.com/view/subhadip-mukherjee/home) and [Lindon Roberts (Melbourne,
+    Australia)](https://lindonroberts.github.io).'
+- date: 10/2025
+  text: 'New preprint: [Stable neural networks and connections to continuous dynamical systems](https://arxiv.org/abs/2510.22299).
+    This is joint work with [Davide Murari](https://davidemurari.com/) and [Ferdia Sherry](https://ferdiasherry.com/)
+    (both Cambridge, UK).'
+- date: 10/2025
+  text: Warm welcome to [Anastasia Doan](https://samba.ac.uk/student/anastasia-doan/) who just has joined
+    our team.
+- date: 10/2025
+  text: Our paper on [Fast PET Reconstruction with Variance Reduction and Prior-Aware Preconditioning](https://www.frontiersin.org/journals/nuclear-medicine/articles/10.3389/fnume.2025.1641215/full)
+    has been published in Frontiers in Nuclear Medicine. In this paper we describe our contribution which
+    [won the 2024 PETRIC challenge](https://github.com/SyneRBI/PETRIC/wiki/Awards-and-results). This is
+    joint work with [Zeljko Kereta](https://maths4dl.ac.uk/team-member/dr-zeljko-kereta) (UCL, UK) and
+    [Georg Schramm](https://gschramm.github.io/) (KU Leuven, Belgium).
+- date: 10/2025
+  text: 'New preprint: [Neural Fields for Highly Accelerated 2D Cine Phase Contrast MRI](https://arxiv.org/abs/2509.25388).
+    This paper is the outcome of a interdisciplinary team between M4DL ([Pablo Arratia](https://samba.ac.uk/student/pablo-arratia-lopez/),
+    [Carola-Bibiane Schönlieb](https://www.damtp.cam.ac.uk/person/cbs31), myself), imaging science in
+    Cambridge ([Martin Graves](https://www.linkedin.com/in/martin-john-graves/?originalSubdomain=uk),
+    [Mary McLean](https://radiology.medschl.cam.ac.uk/about-us/departmental-staff/research-staff/dr-mary-mclean/))
+    and our industrial partner GE HealthCare ([Carolin Pirkl](https://scholar.google.com/citations?user=gPyyXOwAAAAJ&hl=en),
+    [Florian Wiesinger](https://www.linkedin.com/in/florian-wiesinger-478694159/?originalSubdomain=de),
+    [Timo Schirmer](https://www.linkedin.com/in/timo-schirmer-a39b3625/?originalSubdomain=de)).'
+- date: 10/2025
+  text: 'New preprint: [Learning Regularization Functionals for Inverse Problems: A Comparative Study](https://arxiv.org/abs/2510.01755).
+    Joint work with too many people to be named individually, but notably [Johannes Hertrich](https://johertrich.github.io/)
+    (Paris Dauphine and INRIA, France), [Hok Shing Wong](https://maths4dl.ac.uk/team-member/hok-shing-wong)
+    (Bath, UK) and [Sebastian Neumayer](https://www.tu-chemnitz.de/mathematik/invimg/kontakt.en.php) (Chemnitz,
+    Germany).'
+- date: 08/2025
+  text: Our paper on [An Adaptively Inexact Method for Bilevel Learning Using Primal–Dual-Style Differentiation](https://link.springer.com/article/10.1007/s10851-025-01262-w)
+    got published in the Journal for Mathematical Imaging and Vision. This is joint work with [Lea Bogensperger
+    (Zurich, Switzerland)](https://krauthammerlab.ch/authors/leabogensperger/), Tom Pock (Graz, Austria),
+    [Mohammad Sadegh Salehi (UK)](https://mohammadsadeghsalehi.github.io) and [Hok Shing Wong (Bath, UK)](https://maths4dl.ac.uk/team-member/hok-shing-wong).
+- date: 07/2025
+  text: It was a great pleasure hosting so many leading researchers on inverse problems and deep learning
+    in Bath last week for the [Maths4DL Conference on Inverse Problems and Deep Learning](https://maths4dl.ac.uk/newsevents/maths4dl-conference-on-inverse-problems-and-deep-learning).
+    Thanks to everyone for their great contributions!
+- date: 07/2025
+  text: Our paper on [An Adaptively Inexact First-Order Method for Bilevel Optimization with Application
+    to Hyperparameter Learning](https://epubs.siam.org/doi/10.1137/24M1653513) got published in the SIAM
+    Journal on Mathematics of Data Science. This is joint work with [Mohammad Sadegh Salehi](https://mohammadsadeghsalehi.github.io),
+    [Subhadip Mukherjee (Kharagpur, India)](https://sites.google.com/view/subhadip-mukherjee/home) and
+    [Lindon Roberts (Melbourne, Australia)](https://lindonroberts.github.io).
+- date: 07/2025
+  text: Our paper on [Enhancing Dynamic CT Image Reconstruction with Neural Fields and Optical Flow](https://link.springer.com/article/10.1007/s10851-025-01259-5)
+    got published in the Journal for Mathematical Imaging and Vision. This is joint work with [Pablo Arratia](https://samba.ac.uk/student/pablo-arratia-lopez/)
+    and [Lisa Kreusser](https://www.linkedin.com/in/lisa-maria-kreusser/) (both Bath, UK).
+- date: 06/2025
+  text: 'New preprint: [Fast PET Reconstruction with Variance Reduction and Prior-Aware Preconditioning](https://arxiv.org/abs/2506.04976).
+    In this paper we describe our contribution which [won the 2024 PETRIC challenge](https://github.com/SyneRBI/PETRIC/wiki/Awards-and-results).
+    Joint work with [Zeljko Kereta](https://maths4dl.ac.uk/team-member/dr-zeljko-kereta) (UCL, UK) and
+    [Georg Schramm](https://gschramm.github.io/) (KU Leuven, Belgium).'
+- date: 03/2025
+  text: Our paper on [A Guide to Stochastic Optimisation for Large-Scale Inverse Problems](https://iopscience.iop.org/article/10.1088/1361-6420/adc0b7)
+    got published in Inverse Problems. This is joint work with [Zeljko Kereta](https://maths4dl.ac.uk/team-member/dr-zeljko-kereta)
+    (UCL, UK), [Jingwei Liang](https://jliang993.github.io/) (Shanghai Jiao Tong University, China) and
+    [Junqi Tang](https://junqitang.com/) (Birmingham, UK).
+- date: 03/2025
+  text: Our paper on [Complex extension of optical flow and its practical evaluation for undersampled
+    dynamic MRI](https://www.aimsciences.org/article/doi/10.3934/ammc.2025005) got published in Applied
+    Mathematics for Modern Challenges. This is joint work with [Marco Mauritz (Muenster, Germany)](https://www.uni-muenster.de/AMM/num/wirth/people/Mauritz/index.html).
+- date: 02/2025
+  text: Our paper on [Stochastic Primal-Dual Three Operator Splitting Algorithm with Extension to Equivariant
+    Regularization-by-Denoising](https://link.springer.com/chapter/10.1007/978-3-031-92369-2_3) got published
+    in the Proceedings of Scale Space and Variational Methods in Computer Vision 2025. Joint work with
+    [Carola-Bibiane Schönlieb (Cambridge, UK)](https://www.damtp.cam.ac.uk/person/cbs31) and [Junqi Tang
+    (Birmingham, UK)](https://junqitang.com/).
+- date: 02/2025
+  text: Our paper on [Bilevel Learning with Inexact Stochastic Gradients](https://doi.org/10.1007/978-3-031-92366-1_27)
+    got published in the Proceedings of Scale Space and Variational Methods in Computer Vision 2025. Joint
+    work with [Mohammad Sadegh Salehi (Bath, UK)](https://mohammadsadeghsalehi.github.io), [Subhadip Mukherjee
+    (Kharagpur, India)](https://sites.google.com/view/subhadip-mukherjee/home) and [Lindon Roberts (Sydney,
+    Australia)](https://lindonroberts.github.io).
+- date: 01/2025
+  text: 'Our paper on [Randomized Primal-Dual Algorithm with Arbitrary Sampling: Convergence Theory and
+    Applications to Parallel MRI](https://link.springer.com/article/10.1007/s10851-025-01231-3) got published
+    in the Journal of Mathematical Imaging and Vision. This is joint work with [Eric B. Gutierrez (Bath,
+    UK)](https://www.linkedin.com/in/eric-baruch-gutierrez-castillo-570b30124/?originalSubdomain=mx) and
+    [Claire Delplancke (Bath, UK)](https://clairedelplancke.github.io/).'
+- date: 01/2025
+  text: Congratulations to [Seb Scott](https://s-j-scott.github.io/) for completing his PhD!
+- date: 12/2024
+  text: 'New preprint: [Bilevel Learning with Inexact Stochastic Gradients](https://arxiv.org/abs/2412.12049).
+    Joint work with [Mohammad Sadegh Salehi (Bath, UK)](https://mohammadsadeghsalehi.github.io), [Subhadip
+    Mukherjee (Kharagpur, India)](https://sites.google.com/view/subhadip-mukherjee/home) and [Lindon Roberts
+    (Sydney, Australia)](https://lindonroberts.github.io).'
+- date: 12/2024
+  text: 'New preprint: [Complex extension of optical flow and its practical evaluation for undersampled
+    dynamic MRI](https://arxiv.org/abs/2412.12711). Joint work with [Marco Mauritz (Muenster, Germany)](https://www.uni-muenster.de/AMM/num/wirth/people/Mauritz/index.html).'
+- date: 12/2024
+  text: 'New preprint: [Stochastic Primal-Dual Three Operator Splitting Algorithm with Extension to Equivariant
+    Regularization-by-Denoising](https://arxiv.org/abs/2208.01631). Joint work with [Carola-Bibiane Schönlieb
+    (Cambridge, UK)](https://www.damtp.cam.ac.uk/person/cbs31) and [Junqi Tang (Birmingham, UK)](https://junqitang.com/).'
+- date: 12/2024
+  text: 'New preprint: [An Adaptively Inexact Method for Bilevel Learning Using Primal-Dual Style Differentiation](https://arxiv.org/abs/2412.06436).
+    Joint work with [Lea Bogensperger (Zurich, Switzerland)](https://krauthammerlab.ch/authors/leabogensperger/),
+    Tom Pock (Graz, Austria), [Mohammad
+    Sadegh Salehi (Bath, UK)](https://mohammadsadeghsalehi.github.io) and [Hok Shing Wong (Bath, UK)](https://maths4dl.ac.uk/team-member/hok-shing-wong).'
+- date: 12/2024
+  text: 'New preprint: [Stochastic Multiresolution Image Sketching for Inverse Imaging Problems](https://arxiv.org/abs/2412.10249).
+    Joint work with [Alessandro Perelli (Dundee, UK)](https://www.dundee.ac.uk/people/alessandro-perelli)
+    and [Carola-Bibiane Schönlieb (Cambridge, UK)](https://www.damtp.cam.ac.uk/person/cbs31).'
+- date: 12/2024
+  text: 'New preprint: [Efficient gradient-based methods for bilevel learning via recycling Krylov subspaces](https://arxiv.org/abs/2412.08264).
+    Joint work with [Seb Scott (Bath, UK)](https://people.bath.ac.uk/ss2767) and [Silvia Gazzola](https://sites.google.com/view/silviaspersonalwebpage/silvias-homepage)
+    (Pisa, Italy).'
+- date: 10/2024
+  text: Our paper on [On Optimal Regularization Parameters via Bilevel Learning](https://www.degruyter.com/document/doi/10.1515/9783111251233-001/html)
+    got published in the book on Data-driven Models in Inverse Problems. This is joint work with [Seb
+    Scott (Bath, UK)](https://people.bath.ac.uk/ss2767) and [Silvia Gazzola](https://sites.google.com/view/silviaspersonalwebpage/silvias-homepage)
+    (Pisa, Italy).
+- date: 10/2024
+  text: I was invited to join the Editorial Board of SIAM Journal on Imaging Sciences starting January
+    2025.
+- date: 10/2024
+  text: Our paper on [Practical Acceleration of the Condat-Vũ Algorithm](https://epubs.siam.org/doi/full/10.1137/23M159473X)
+    got published in SIAM Journal on Imaging Sciences. This is work with [Derek Driggs](https://www.researchgate.net/profile/Derek_Driggs)
+    (formerly Cambridge, UK), Carola-Bibiane Schönlieb
+    (Cambridge, UK) and [Junqi Tang](https://junqitang.com/) (Birmingham, UK).
+- date: 10/2024
+  text: 'New preprint: [A Primal-dual algorithm for image reconstruction with ICNNs](https://arxiv.org/abs/2410.12441).
+    Joint work with [Hok Shing Wong](https://maths4dl.ac.uk/team-member/hok-shing-wong) and [Subhadip
+    Mukherjee (Kharagpur, India)](https://sites.google.com/view/subhadip-mukherjee/home).'
+- date: 07/2024
+  text: Our paper on [Proximal Langevin Sampling With Inexact Proximal Mapping](https://epubs.siam.org/doi/full/10.1137/23M1593565)
+    got published in SIAM Journal on Imaging Sciences. This is joint work with [Lorenz Kuger (DESY Hamburg,
+    Germany)](https://www.researchgate.net/profile/Lorenz-Kuger) and Carola-Bibiane Schönlieb (Cambridge,
+    UK).
+- date: 06/2024
+  text: 'New preprint: [Coupling Analysis of the Asymptotic Behaviour of a Primal-Dual Langevin Algorithm](https://arxiv.org/abs/2405.18098).
+    Joint work with [Martin Burger](https://helmholtz-imaging.de/person/prof-dr-martin-burger/), [Lorenz
+    Kuger](https://connect.helmholtz-imaging.de/expert/124) and [Lukas Weigand](https://helmholtz-imaging.de/person/lukas-weigand/)
+    (all DESY, Germany).'
+- date: 06/2024
+  text: 'New preprint: [A Guide to Stochastic Optimisation for Large-Scale Inverse Problems](https://arxiv.org/abs/2406.06342).
+    Joint work with [Zeljko Kereta](https://maths4dl.ac.uk/team-member/dr-zeljko-kereta) (UCL, UK), [Jingwei
+    Liang](https://jliang993.github.io/) (Shanghai Jiao Tong University, China) and [Junqi Tang](https://junqitang.com/)
+    (Birmingham, UK).'
+- date: 06/2024
+  text: 'New preprint: [Enhancing Dynamic CT Image Reconstruction with Neural Fields Through Explicit
+    Motion Regularizers](https://arxiv.org/abs/2406.01299). Joint work with [Pablo Arratia](https://samba.ac.uk/student/pablo-arratia-lopez/)
+    and [Lisa Kreusser](https://www.linkedin.com/in/lisa-maria-kreusser/) (both Bath, UK).'
+- date: 06/2024
+  text: 'New preprint: [Learning Preconditioners for Inverse Problems](https://arxiv.org/abs/2406.00260).
+    Joint work with [Patrick Fahy](https://samba.ac.uk/student/patrick-fahy/) (Bath, UK) and [Mohammad
+    Golbabaee](https://mgolbabaee.wordpress.com/) (Bristol, UK).'
+- date: 04/2024
+  text: 'Our paper on [Designing Stable Neural Networks using Convex Analysis and ODEs](https://www.sciencedirect.com/science/article/pii/S0167278924001106?via%3Dihub)
+    got published in Physica D: Nonlinear Phenomena. This is joint work with [Elena Celledoni](https://www.ntnu.edu/employees/elena.celledoni),
+    [Davide Murari](https://davidemurari.com/), [Brynjulf Owren](https://www.ntnu.edu/employees/brynjulf.owren)
+    (all NTNU, Norway), Carola-Bibiane Schönlieb and
+    [Ferdia Sherry](https://ferdiasherry.com/) (both Cambridge, UK).'
+- date: 03/2024
+  text: 'New preprint: [Practical Acceleration of the Condat-Vũ Algorithm](https://arxiv.org/abs/2403.17100).
+    Joint work with [Derek Driggs](https://www.researchgate.net/profile/Derek_Driggs) (formerly Cambridge,
+    UK), Carola-Bibiane Schönlieb (Cambridge, UK)
+    and [Junqi Tang](https://junqitang.com/) (Birmingham, UK).'
+- date: 03/2024
+  text: Our paper on [Stochastic Primal–Dual Hybrid Gradient Algorithm with Adaptive Step Sizes](https://doi.org/10.1007/s10851-024-01174-1)
+    got published in Journal of Mathematical Imaging and Vision. Joint work with Antonin Chambolle (Paris-Dauphine,
+    France), [Claire Delplancke (EDF, France)](https://clairedelplancke.github.io/),
+    Carola-Bibiane Schönlieb (Cambridge, UK) and [Junqi
+    Tang](https://junqitang.com/) (Birmingham, UK).
+- date: 01/2024
+  text: 'Our paper on [Regularization of Inverse Problems: Deep Equilibrium Models versus Bilevel Learning](https://www.aimsciences.org/article/doi/10.3934/naco.2023026)
+    got published in AIMS Numerical Algebra, Control and Optimization. This is joint work with Danilo
+    Riccio (Queen Mary, UK) and [Martin Benning
+    (UCL, UK)](https://profiles.ucl.ac.uk/95169-martin-benning).'
+- date: 01/2024
+  text: Our paper on [Uncertainty quantification in computed tomography pulmonary angiography](https://academic.oup.com/pnasnexus/article/3/1/pgad404/7585855?utm_source=etoc&utm_campaign=pnasnexus&utm_medium=email)
+    got published by PNAS Nexus. This is joint work with [Adwaye Rambojun (formerly Bath, UK; now GSK,
+    UK)](https://www.linkedin.com/in/adwaye-rambojun/?originalSubdomain=uk), [Audrey Repetti (Heriot-Watt,
+    UK)](https://sites.google.com/view/audreyrepetti) and a team around [Jonathan Rodrigues (Royal United
+    Hospital, UK)](https://www.linkedin.com/in/jonathan-rodrigues-034093226/?originalSubdomain=uk).
+- date: 11/2023
+  text: Our paper on [Analyzing Inexact Hypergradients for Bilevel Learning](https://academic.oup.com/imamat/advance-article/doi/10.1093/imamat/hxad035/7456287)
+    got published by IMA Journal of Applied Mathematics. This is joint work with [Lindon Roberts (Sydney,
+    Australia)](https://lindonroberts.github.io/).
+- date: 10/2023
+  text: Our paper on [Regularising Inverse Problems with Generative Machine Learning Models](https://link.springer.com/article/10.1007/s10851-023-01162-x?utm_source=rct_congratemailt&utm_medium=email&utm_campaign=oa_20231009&utm_content=10.1007/s10851-023-01162-x)
+    got published by the Journal of Mathematical Imaging and Vision. This is joint work with [Margaret
+    Duff (STFC, UK)](https://www.linkedin.com/in/margaret-duff-319246250/?originalSubdomain=uk) and [Neill
+    Campbell (Bath, UK)](http://cs.bath.ac.uk/~nc537/).
+- date: 08/2023
+  text: 'New preprint: [Dynamic Bilevel Learning with Inexact Line Search](https://arxiv.org/abs/2308.10098).
+    Joint work with [Mohammad Sadegh Salehi (Bath, UK)](https://mohammadsadeghsalehi.github.io), [Subhadip
+    Mukherjee (Kharagpur, India)](https://sites.google.com/view/subhadip-mukherjee/home) and [Lindon Roberts
+    (Sydney, Australia)](https://lindonroberts.github.io).'
+- date: 07/2023
+  text: Congratulations to [Eric Baruch Gutiérrez Castillo](https://www.linkedin.com/in/eric-baruch-gutierrez-castillo-570b30124/?originalSubdomain=mx)
+    for completing his PhD!
+- date: 07/2023
+  text: Our paper on [VAEs with structured image covariance applied to compressed sensing MRI](https://iopscience.iop.org/article/10.1088/1361-6560/ace49a)
+    got accepted by IOP Phyics in Medicine and Biology. This is joint work with [Margaret Duff (STFC,
+    UK)](https://www.linkedin.com/in/margaret-duff-319246250/?originalSubdomain=uk), [Neill Campbell (Bath,
+    UK)](http://cs.bath.ac.uk/~nc537/) and [Ivor Simpson (Sussex, UK)](https://profiles.sussex.ac.uk/p504012-ivor-simpson).
+- date: 07/2023
+  text: 'New preprint: [Proximal Langevin Sampling With Inexact Proximal Mapping](https://arxiv.org/abs/2306.17737).
+    Joint work with [Lorenz Kuger (DESY Hamburg, Germany)](https://www.researchgate.net/profile/Lorenz-Kuger)
+    and Carola-Bibiane Schönlieb (Cambridge, UK).'
+- date: 07/2023
+  text: 'New preprint: [Designing Stable Neural Networks using Convex Analysis and ODEs](https://arxiv.org/abs/2306.17332).
+    Joint work with [Elena Celledoni](https://www.ntnu.edu/employees/elena.celledoni), [Davide Murari](https://davidemurari.com/),
+    [Brynjulf Owren](https://www.ntnu.edu/employees/brynjulf.owren) (all NTNU, Norway), Carola-Bibiane
+    Schönlieb and [Ferdia Sherry](https://ferdiasherry.com/)
+    (both Cambridge, UK).'
+- date: 05/2023
+  text: 'New preprint: [On Optimal Regularization Parameters via Bilevel Learning](https://arxiv.org/abs/2305.18394).
+    Joint work with [Seb Scott](https://people.bath.ac.uk/ss2767) and [Silvia Gazzola](https://sites.google.com/view/silviaspersonalwebpage/silvias-homepage)
+    (both Bath, UK).'
+- date: 03/2023
+  text: Congratulations to [Margaret Duff](http://people.bath.ac.uk/magd21/) for completing her PhD!
+- date: 03/2023
+  text: We are looking for excellent candidates to join our team on image reconstruction as a PhD student.
+    If you are interested, please find more information [here](https://www.findaphd.com/phds/project/holistic-data-approaches-for-image-reconstruction/?p156754).
+- date: 01/2023
+  text: 'New preprint: [Stochastic Primal Dual Hybrid Gradient Algorithm with Adaptive Step-Sizes](https://arxiv.org/abs/2301.02511),
+    Joint work with Antonin Chambolle (Paris-Dauphine, France),
+    [Claire Delplancke (Bath, UK)](https://clairedelplancke.github.io/), Carola-Bibiane Schönlieb
+    and [Junqi Tang](https://junqitang.com/) (both Cambridge, UK).'
+- date: 01/2023
+  text: 'New preprint: [Uncertainty Quantification in CT pulmonary angiography](https://arxiv.org/abs/2301.02467).
+    Joint work with [Adwaye Rambojun (Bath, UK)](https://people.bath.ac.uk/amr62/), Hend Komber, Jennifer
+    Rossdale, [Jay Suntharalingam](https://www.ruh.nhs.uk/For_Clinicians/departments_ruh/Respiratory/consultants.asp?menu_id=2),
+    [Jonathan Rodrigues](https://www.linkedin.com/in/jonathan-rodrigues-034093226/?trk=public_profile_browsemap&originalSubdomain=uk)
+    (all Royal United Hospital, Bath, UK) and [Audrey Repetti (Heriott Watt, UK)](https://sites.google.com/view/audreyrepetti?pli=1).'
+- date: 01/2023
+  text: 'New preprint: [Analyzing Inexact Hypergradients for Bilevel Learning](https://arxiv.org/abs/2301.04764).
+    Joint work with [Lindon Roberts (Sydney, Australia)](https://lindonroberts.github.io/).'
+- date: 11/2022
+  text: We were awarded the [John Ockendon Prize](https://www.cambridge.org/core/journals/european-journal-of-applied-mathematics/information/john-ockendon-prize#fndtn-current)
+    of the European Journal of Applied Mathematics for our paper on [Structure-preserving deep learning](https://www.cambridge.org/core/journals/european-journal-of-applied-mathematics/article/structurepreserving-deep-learning/15384A9F2776B2D1C1F1D3CDA390D779).
+- date: 10/2022
+  text: 'New preprint: [Compressed Sensing MRI Reconstruction Regularized by VAEs with Structured Image
+    Covariance](https://arxiv.org/abs/2210.14586). This is joint work with [Margaret Duff](http://people.bath.ac.uk/magd21/),
+    [Neill Campbell](http://cs.bath.ac.uk/~nc537/) (both Bath, UK) and [Ivor Simpson](https://profiles.sussex.ac.uk/p504012-ivor-simpson)
+    (Sussex, UK).'
+- date: 10/2022
+  text: I joined the new founded AIMS journal on [Applied Mathematics for Modern Challenges (AMMC)](https://www.aimsciences.org/AMMC)
+    as an Associate Editor. The focus of the journal is to on real world applications of applied mathematics.
+- date: 09/2022
+  text: Our paper on [Imaging with Equivariant Deep Learning](https://arxiv.org/abs/2209.01725) has been
+    accepted by the IEEE Signal Processing Magazine. It is also available on [arxiv](https://arxiv.org/abs/2209.01725).
+    This is joint work with Dongdong Chen (U Edinburgh, UK), Mike Davies
+    (U Edinburgh, UK), Carola-Bibiane Schönlieb
+    (Cambridge, UK), [Ferdia Sherry (Cambridge, UK)](https://ferdiasherry.com/),
+    [Julián Tachella (Lyon, France)](https://tachella.github.io/).
+- date: 07/2022
+  text: New preprint out [On the convergence and sampling of randomized primal-dual algorithms and their
+    application to parallel MRI reconstruction](https://arxiv.org/abs/2207.12291). This is joint work
+    with [Eric B. Gutierrez (Bath, UK)](https://www.linkedin.com/in/eric-baruch-gutierrez-castillo-570b30124/?originalSubdomain=mx)
+    and [Claire Delplancke (Bath, UK)](https://clairedelplancke.github.io/).
+- date: 06/2022
+  text: 'New preprint out on [Regularization of Inverse Problems: Deep Equilibrium Models versus Bilevel
+    Learning](https://arxiv.org/abs/2206.13193). This is joint work with Danilo Riccio
+    and Martin Benning (both Queen Mary, UK).'
+- date: 05/2022
+  text: I was selected to join the [EPSRC Mathematical Sciences Early Career Forum](https://www.ukri.org/what-we-offer/browse-our-areas-of-investment-and-support/mathematical-sciences-theme).
+    A key aim of the forum is to act as an informal advisory stream regarding EPSRC’s mathematical sciences
+    strategy.
+- date: 05/2022
+  text: Huge congratulations to Claire Deplancke who won the 2022 CoSeC Impact Award!
+- date: 03/2022
+  text: The opening workshop of our EPSRC Programme Grant on the [Mathematics of Deep Learning](https://gow.epsrc.ukri.org/NGBOViewGrant.aspx?GrantRef=EP/V026259/1)
+    will take place on 21/22 April in Bath with the option to virtually join in. Some more information
+    is available [here](https://people.bath.ac.uk/mascjb/maths4dl.html).
+- date: 03/2022
+  text: Our paper on [Enhancing the spatial resolution of hyperpolarized carbon‐13 MRI of human brain
+    metabolism using structure guidance](https://onlinelibrary.wiley.com/doi/10.1002/mrm.29045?__cf_chl_jschl_tk__=pmd_7EuVokSlIjrpNSiKe4624gTOhTfAFpt6ORThF166u6w-1635260709-0-gqNtZGzNAiWjcnBszQwR)
+    was the [No 1 Pick for March by the Editor of Magnetic Resonance in Medicine](https://www.linkedin.com/posts/mrm-highlights_mri-ismrm-medicalimaging-activity-6904832430398914560-Lrvd).
+    Always good to see when people like your research!
+- date: 03/2022
+  text: I am co-organizing with [Daniel Lesnic (Leeds)](https://eps.leeds.ac.uk/maths/staff/4052/professor-daniel-lesnic)
+    a special issue on "The Applied Mathematics of Machine Learning" for [IMA Journal of Applied Mathematics](https://academic.oup.com/imamat).
+    Please let me know if you are interested in submitting to our special issue.
+- date: 01/2022
+  text: Our programme grant on the [Mathematics of Deep Learning](https://gow.epsrc.ukri.org/NGBOViewGrant.aspx?GrantRef=EP/V026259/1)
+    just started! Looking forward to 5 years of exciting research. See [here](https://people.bath.ac.uk/mascjb/maths4dl.html)
+    for more details.
+- date: 11/2021
+  text: Want to do a PhD with me on inverse problems and machine learning? We are always looking for talented
+    students! You can find more information for a current project with [Mohammad Golbabaee (Bath Computer
+    Science, UK)](https://mgolbabaee.wordpress.com) [here](https://www.findaphd.com/phds/project/interpretable-and-transparent-machine-learning-algorithms-for-medical-image-computing/?p107106).
+- date: 10/2021
+  text: I am a guest editor at IOP Inverse Problems for a special issue on [Big Data Inverse Problems](https://iopscience.iop.org/journal/0266-5611/page/Special%20Issue%20On%20Big%20Data%20Inverse%20Problems).
+    The other guest editors are Matthias Chung (Virginia Tech, US)
+    and Carola-Bibiane Schönlieb (Cambridge, UK). The
+    deadline for papers is 31 July, 2022.
+- date: 10/2021
+  text: Our paper on [Enhancing the spatial resolution of hyperpolarized carbon‐13 MRI of human brain
+    metabolism using structure guidance](https://onlinelibrary.wiley.com/doi/10.1002/mrm.29045?__cf_chl_jschl_tk__=pmd_7EuVokSlIjrpNSiKe4624gTOhTfAFpt6ORThF166u6w-1635260709-0-gqNtZGzNAiWjcnBszQwR)
+    was published in Magnetic Resonance in Medicine. This is joint work with [Ferdia Gallagher](https://radiology.medschl.cam.ac.uk/about-us/departmental-staff/academic-staff/professor-ferdia-a-gallagher/),
+    [Mary McLean](https://radiology.medschl.cam.ac.uk/about-us/departmental-staff/research-staff/dr-mary-mclean/)
+    and Carola-Bibiane Schönlieb (all Cambridge, UK).
+- date: 10/2021
+  text: Congratulations to [Ferdia Sherry](https://ferdiasherry.com/) for passing his PhD viva with minor
+    corrections!
+- date: 10/2021
+  text: My new contract as a Reader in the Department of Mathematical Sciences at the University Bath
+    just became effective. Really looking forward to more productive years to come!
+- date: 07/2021
+  text: 'Paper published: Our paper on [Equivariant neural networks for inverse problems](https://iopscience.iop.org/article/10.1088/1361-6420/ac104f)
+    was published in IOP Inverse Problems. This is joint work with [Elena Celledoni](https://www.ntnu.edu/employees/elena.celledoni),
+    [Brynjulf Owren](https://www.ntnu.edu/employees/brynjulf.owren) (both NTNU, Norway), [Christian Etmann](https://www.maths.cam.ac.uk/person/ce377),
+    Carola-Bibiane Schönlieb and [Ferdia Sherry](https://ferdiasherry.com/)
+    (all Cambridge, UK).'
+- date: 07/2021
+  text: Our paper on [A geometric integration approach to nonsmooth, nonconvex optimisation](https://link.springer.com/article/10.1007%2Fs10208-020-09489-2)
+    got published in Foundations of Computational Mathematics. This is joint work with [Erlend Riis](https://www.maths.cam.ac.uk/erlend-riis),
+    Carola-Bibiane Schönlieb (both Cambridge, UK) and
+    [Reinout Quispel](https://www.latrobe.edu.au/school-engineering-and-mathematical-sciences/about/our-staff/profile?uname=GRQuispel)
+    (Melbourne, Australia).
+- date: 07/2021
+  text: New preprint out on [Regularising Inverse Problems with Generative Machine Learning Models](https://arxiv.org/abs/2107.11191).
+    This is joint work with [Margaret Duff](http://people.bath.ac.uk/magd21/) and [Neill Campbell](http://cs.bath.ac.uk/~nc537/)
+    (both Bath, UK).
+- date: 07/2021
+  text: Our paper on [Synergistic Multi-spectral CT Reconstruction with Directional Total Variation](https://doi.org/10.1098/rsta.2020.0198)
+    got published in the Philosophical Transactions A of the Royal Society. This is joint work with [Evelyn
+    Cueva (Escuela Politecnica Nacional and Universidad Tecnica de Cotopaxi, both Ecuador)](https://www.researchgate.net/profile/Evelyn_Cueva),
+    [Alexander Meaney (Helsinki, Finland)](https://researchportal.helsinki.fi/en/persons/alexander-meaney)
+    and [Samuli Siltanen (Helsinki, Finland)](http://www.siltanen-research.net/).
+- date: 07/2021
+  text: Our paper on [Motion estimation and correction for simultaneous PET/MR using SIRF and CIL](https://doi.org/10.1098/rsta.2020.0208)
+    got published in the Philosophical Transactions A of the Royal Society. This is joint work with many
+    people from [CCP SyneRBI](https://www.ccpsynerbi.ac.uk/), in particular [Richard Brown](https://www.kcl.ac.uk/people/richard-brown-1)
+    (KCL, UK) and [Kris Thielemans](https://iris.ucl.ac.uk/iris/browse/profile?upi=KTHIE60) (UCL, UK).
+- date: 05/2021
+  text: New book chapter out on [Multi-modality Imaging with Structure-Promoting Regularizers](https://link.springer.com/referenceworkentry/10.1007%2F978-3-030-03009-4_58-1)
+    as part of the [Handbook of Mathematical Models and Algorithms in Computer Vision and Imaging](https://link.springer.com/referencework/10.1007%2F978-3-030-03009-4).
+    This is a good starting point if you are interested in multi-modality imaging and guided image reconstruction.
+- date: 05/2021
+  text: Our paper out on efficient algorithms for supervised machine learning for inverse problems (bilevel
+    learning) [Inexact Derivative-Free Optimization for Bilevel Learning](https://link.springer.com/article/10.1007/s10851-021-01020-8)
+    has been published by the Journal of Mathematical Imaging and Vision. This is joint work with [Lindon
+    Roberts](https://lindonroberts.github.io/) (ANU, Australia).
+- date: 05/2021
+  text: Need an introduction to synergistic image reconstruction for multi-modality imaging? Check out
+    our recent review paper on [(An overview of) Synergistic reconstruction for multimodality/multichannel
+    imaging methods](https://royalsocietypublishing.org/doi/abs/10.1098/rsta.2020.0205). This is joint
+    work with [Simon Arridge](http://www0.cs.ucl.ac.uk/staff/S.Arridge/) and [Kris Thielemans](https://iris.ucl.ac.uk/iris/browse/profile?upi=KTHIE60)
+    (both UCL, UK).
+- date: 05/2021
+  text: New paper out on [Convergence Properties of a Randomized Primal-Dual Algorithm with Applications
+    to Parallel MRI](https://link.springer.com/chapter/10.1007/978-3-030-75549-2_21). This is joint work
+    with [Eric B. Gutierrez (Bath, UK)](https://www.linkedin.com/in/eric-baruch-gutierrez-castillo-570b30124/?originalSubdomain=mx)
+    and [Claire Delplancke (Bath, UK)](https://clairedelplancke.github.io/). It will be presented by Eric
+    at Scale Space and Variational Methods in Computer Vision.
+- date: 03/2021
+  text: Our Progamme Grant on the [Mathematics of Deep Learning](https://gow.epsrc.ukri.org/NGBOViewGrant.aspx?GrantRef=EP/V026259/1)
+    got funded by the EPSRC. Very excited about our 5-year project starting in January 2022 with [Chris
+    Budd (Bath, UK)](https://people.bath.ac.uk/mascjb/), [Simon Arridge (UCL, UK)](http://www0.cs.ucl.ac.uk/staff/S.Arridge/),
+    [Bangti Jin (UCL, UK)](http://www0.cs.ucl.ac.uk/staff/B.Jin/), Carola-Bibiane Schönlieb (Cambridge,
+    UK) and [Richard Nickl (Cambridge, UK)](http://www.statslab.cam.ac.uk/~nickl/Site/_.html).
+- date: 02/2021
+  text: New preprint out on [Equivariant neural networks for inverse problems](https://arxiv.org/abs/2102.11504).
+    This is joint work with [Elena Celledoni (NTNU, Norway)](https://www.ntnu.edu/employees/elena.celledoni),
+    [Christian Etmann (Cambridge, UK)](https://www.maths.cam.ac.uk/person/ce377), [Brynjulf Owren (NTNU,
+    Norway)](https://www.ntnu.edu/employees/brynjulf.owren), Carola-Bibiane Schönlieb (Cambridge, UK)
+    and [Ferdia Sherry (Cambridge, UK)](https://ferdiasherry.com/).
+- date: 01/2021
+  text: New preprint out on [Synergistic Multi-spectral CT Reconstruction with Directional Total Variation](https://arxiv.org/abs/2101.01834).
+    This is joint work with [Evelyn Cueva (Escuela Politecnica Nacional and Universidad Tecnica de Cotopaxi,
+    both Ecuador)](https://www.researchgate.net/profile/Evelyn_Cueva), [Alexander Meaney (Helsinki, Finland)](https://researchportal.helsinki.fi/en/persons/alexander-meaney)
+    and [Samuli Siltanen (Helsinki, Finland)](http://www.siltanen-research.net/).
+- date: 12/2020
+  text: Our paper [Robust Image Reconstruction with Misaligned Structural Information](https://ieeexplore.ieee.org/document/9288664)
+    got published by IEEE Access. This is joint work with [Leon Bungert](https://en.www.math.fau.de/applied-mathematics-prof-burger/members/leon-bungert/)
+    (Erlangen, Germany).
+- date: 11/2020
+  text: 'Our paper on [Efficient Hyperparameter Tuning with Dynamic Accuracy Derivative-Free Optimization](https://opt-ml.org/papers/2020/paper_24.pdf)
+    got accepted to the [NeurIPS 2020](https://neurips.cc/) workshop [OPT2020: Optimization for Machine
+    Learning](https://opt-ml.org/). This is joint work with [Lindon Roberts](https://lindonroberts.github.io/)
+    (ANU, Australia).'
+- date: 10/2020
+  text: New preprint out on faster reconstruction for Magnetic Resonance Fingerprinting, see [link](https://arxiv.org/abs/2010.03386).
+    This is joint work with my student Sam Cortinhas and [Mohammad Golbabaee](https://mgolbabaee.wordpress.com/)
+    (Bath).
+- date: 09/2020
+  text: Our paper on [Accelerating Variance-Reduced Stochastic Gradient Methods](https://link.springer.com/article/10.1007/s10107-020-01566-2)
+    got accepted by Mathematical Programming. This is joint work with [Derek Driggs](https://www.researchgate.net/profile/Derek_Driggs)
+    and Carola-Bibiane Schönlieb (both Cambridge,
+    UK).
+- date: 08/2020
+  text: Our paper on [Learning the Sampling Pattern for MRI](https://ieeexplore.ieee.org/document/9169909)
+    got accepted by IEEE Transactions on Medical Imaging. This is joint work with Ferdia Sherry, Martin
+    J. Graves, Georg Maierhofer, Guy Williams, Carola-Bibiane Schönlieb (all Cambridge, UK), Martin Benning
+    (Queen Mary, London, UK) and Juan Carlos De los Reyes (Quito, Ecuador).
+- date: 07/2020
+  text: 'Alberto Paganini
+    and I are organising an LMS-workshop on [Imaging meets Computational PDEs](https://sites.google.com/view/imaging-pde-2020).
+    Please sign up [here](https://docs.google.com/forms/d/e/1FAIpQLSclFvEr6rs1rLpUof96WGtuwK2fJcy-ZTw1Kp_HQ0hp8PABog/viewform)
+    if you want to attend.'
+- date: 07/2020
+  text: New review paper out on [Multi-modality imaging with structure-promoting regularisers](https://arxiv.org/abs/2007.11689).
+    If you are new to image reconstruction from multi-modality imaging data, this is the best place to
+    start!
+- date: 06/2020
+  text: 'New paper out on efficient algorithms for supervised machine learning for inverse problems: [Inexact
+    Derivative-Free Optimization for Bilevel Learning](https://arxiv.org/abs/2006.12674). This is joint
+    work with [Lindon Roberts](https://lindonroberts.github.io/) (ANU, Australia).'
+- date: 05/2020
+  text: New paper out on [Structure preserving deep learning](https://arxiv.org/abs/2006.03364). In this
+    paper we review several connections between deep learning and mathematical fields like numerical analyis,
+    optimal control and inverse problems. This is joint work with [Elena Celledoni (NTNU, Norway)](https://www.ntnu.edu/employees/elena.celledoni),
+    [Christian Etmann (Cambridge, UK)](https://www.maths.cam.ac.uk/person/ce377), [Robert McLachlan (Massey
+    University, New Zealand)](https://www.massey.ac.nz/~rmclachl/), [Brynjulf Owren (NTNU, Norway)](https://www.ntnu.edu/employees/brynjulf.owren),
+    Carola-Bibiane Schönlieb (Cambridge, UK) and [Ferdia
+    Sherry (Cambridge, UK)](https://ferdiasherry.com/).
+- date: 04/2020
+  text: Congratulations to my PhD student Margaret Duff who was awarded a Doctoral Recognition Award.
+    Only 14 such awards were handed out to PhD students in Bath this year.
+- date: 04/2020
+  text: Glad to be named an ["outstanding reviewer"](https://publishingsupport.iopscience.iop.org/questions/inverse-problems-2019-reviewer-awards/)
+    for IOP Inverse Problems.
+- date: 04/2020
+  text: 'New paper out on making structure-promoting regularizers robust to misalignment: [Robust Image
+    Reconstruction with Misaligned Structural Information](https://arxiv.org/abs/2004.00589). This is
+    joint work with [Leon Bungert](https://en.www.math.fau.de/applied-mathematics-prof-burger/members/leon-bungert/)
+    (Erlangen, Germany).'
+- date: 03/2020
+  text: 'We got awarded a "collaborative computational project" (CCP) on [Synergistic Reconstruction for
+    Biomedical Imaging](https://gow.epsrc.ukri.org/NGBOViewGrant.aspx?GrantRef=EP/T026693/1) by EPSRC.
+    The aim is to develop a software framework to support multi-modality imaging, e.g. PET-MR, SPECT-CT.
+    Lead by [Kris Thielemans](https://iris.ucl.ac.uk/iris/browse/profile?upi=KTHIE60) (UCL), the project
+    includes a wide UK network: [David Atkinson](https://www.ucl.ac.uk/medical-imaging/staff/principal-investigators/dr-david-atkinson)
+    (UCL), me (Bath), [Julian Matthews](https://www.research.manchester.ac.uk/portal/julian.matthews.html)
+    (Manchester), [Andrew Reader](https://www.kcl.ac.uk/people/andrew-reader) (KCL) and [Charalampos "Harry"
+    Tsoumpas](https://medicinehealth.leeds.ac.uk/medicine/staff/3400/dr-charalampos-tsoumpas) (Leeds).
+    This project''s predecessor was CCP PET-MR.'
+- date: 02/2020
+  text: Congratulations to [Samuel Cortinhas](https://www.linkedin.com/in/samuel-cortinhas-336bb9193/?originalSubdomain=uk).
+    He was invited to present his work that he did with me in summer 2019 at this year's [Posters in Parliament](https://www.bcur.org/about/posters-in-parliment/)
+    as part of the British Conference of Undergraduate Research (BCUR). Here
+    you can read more about it.
+- date: 01/2020
+  text: Congratulations to my PhD student [Margaret Duff](http://people.bath.ac.uk/magd21/) who was invited
+    to present her research at the UK Parliament as part of STEM for BRITAIN 2020.
+- date: 01/2020
+  text: '[Chris Budd (Bath, UK)](https://people.bath.ac.uk/mascjb/) is turning 60 and we are celebrating
+    this with a [workshop](https://sites.google.com/view/chrisbudd60) on 4 March 2020 in Bath, see [here](https://sites.google.com/view/chrisbudd60)
+    for more details. This [event](https://sites.google.com/view/chrisbudd60) is organized by [Arie Iserles
+    (Cambridge, UK)](http://www.damtp.cam.ac.uk/user/ai/Arieh_Iserles/Arieh_Iserles.html), Carola-Bibiane
+    Schönlieb (Cambridge, UK) and myself.'
+- date: 12/2019
+  text: 'New paper out on [SIRF: Synergistic Image Reconstruction Framework](https://www.sciencedirect.com/science/article/pii/S0010465519303984)
+    to be published in Computer Physics Communication. This is joint work with many people from all around
+    the work lead by [Kris Thielemans (UCL, UK)](https://iris.ucl.ac.uk/iris/browse/profile?upi=KTHIE60).'
+- date: 12/2019
+  text: I am organising the [2020 LMS-Bath Symposium on the Mathematics of Machine Learning](https://mathml2020.github.io/)
+    together with [Philip Aston (Surrey)](https://www.surrey.ac.uk/people/philip-aston), Catherine Higham
+    (Glasgow) and Clarice Poon (Bath).
+- date: 12/2019
+  text: 'Our paper on [Deep learning as optimal control problems: models and numerical methods](https://www.aimsciences.org/article/doi/10.3934/jcd.2019009)
+    got published in the Journal of Computational Dynamics. This is joint work with Martin Benning (QMUL,
+    UK), [Elena Celledoni (NTNU, Norway)](https://www.ntnu.edu/employees/elena.celledoni),
+    [Brynjulf Owren (NTNU, Norway)](https://www.ntnu.edu/employees/brynjulf.owren) and Carola-Bibiane
+    Schönlieb (Cambridge, UK).'
+- date: 11/2019
+  text: Congratulations to my student Sam Cortinhas who won an IMI best poster prize.
+- date: 10/2019
+  text: New paper out on [Accelerating Variance-Reduced Stochastic Gradient Methods](https://arxiv.org/abs/1910.09494).
+    This is joint work with [Derek Driggs](https://www.maths.cam.ac.uk/postgrad/cca/people/dtd24.html)
+    and Carola-Bibiane Schönlieb (both Cambridge).
+- date: 09/2019
+  text: Are you a motivated researcher looking for a PostDoc position in the UK? Are you interested in
+    Machine Learning? Are you interested in Imaging? Then we want YOU! Apply [here](https://www.bath.ac.uk/jobs/Vacancy.aspx?ref=CC7058).
+- date: 08/2019
+  text: Our paper on [Faster PET reconstruction with non-smooth priors by randomization and preconditioning](https://iopscience.iop.org/article/10.1088/1361-6560/ab3d07)
+    just got accepted in [Physics in Medicine & Biology](https://iopscience.iop.org/journal/0031-9155).
+- date: 07/2019
+  text: I am looking for outstanding candidates for a 3-year PostDoc position in Inverse Problems and
+    Optimization, see [link](https://www.bath.ac.uk/jobs/Vacancy.aspx?ref=CC6696R) for more information.
+- date: 06/2019
+  text: '[Margaret Duff](http://people.bath.ac.uk/magd21/) now starts the research part of her PhD on
+    machine learning and imaging. She is supervised by [Neill Campbell](http://cs.bath.ac.uk/~nc537/)
+    and myself.'
+- date: 06/2019
+  text: New paper out on [Learning the Sampling Pattern for MRI](https://128.84.21.199/pdf/1906.08754.pdf).
+    This is joint work with Ferdia Sherry, Martin J. Graves, Georg Maierhofer, Guy Williams, Carola-Bibiane
+    Schönlieb (all Cambridge, UK), Martin Benning (Queen Mary, London, UK) and Juan Carlos De los Reyes
+    (Quito, Ecuador).
+- date: 06/2019
+  text: We were awarded a grant from the Faraday Institute for "Quantitative Imaging of Multi-Scale Dynamic
+    Phenomena at Electrochemical Interfaces". This is a multi-institute collaboration lead by [Nigel Browning](https://www.liverpool.ac.uk/engineering/staff/nigel-browning/),
+    Liverpool. As part of this project a PostDoc in Bath will be advertised soon.
+- date: 06/2019
+  text: '[Konstantin Mishchenko](https://konstmish.github.io/) is visiting us from KAUST, Saudi Arabia
+    for two weeks in June 2019.'
+- date: 05/2019
+  text: I was awarded a Leverhulme Early Career fellowship on "A Continuous Approach to Machine Learning
+    for Image Reconstruction" to start in May 2020.
+- date: 04/2019
+  text: I am looking for outstanding candidates for a 3-year PostDoc position on inverse problems, PET
+    imaging and optimisation, see [link](https://www.bath.ac.uk/jobs/Vacancy.aspx?ref=CC6696) for more
+    information. This position is part of our EPSRC project [EP/S026045/1](https://gow.epsrc.ukri.org/NGBOViewGrant.aspx?GrantRef=EP/S026045/1)
+    on [Improving Localisation, Diagnosis and Quantification in Clinical and Medical PET Imaging with
+    Randomised Optimisation](https://petpp.github.io).
+- date: 04/2019
+  text: 'New preprint out on the connection between deep learning and optimal control with ODEs: [Deep
+    learning as optimal control problems: models and numerical methods](https://arxiv.org/abs/1904.05657).
+    This is joint work with Martin Benning (QMUL, London, UK),
+    [Elena Celledoni (NTNU, Norway)](https://www.ntnu.edu/employees/elena.celledoni), [Brynjulf Owren
+    (NTNU, Norway)](https://www.ntnu.edu/employees/brynjulf.owren) and Carola-Bibiane Schönlieb (Cambridge,
+    UK).'
+- date: 03/2019
+  text: Our paper on [Enhancing joint reconstruction and segmentation with non-convex Bregman iteration](https://iopscience.iop.org/article/10.1088/1361-6420/ab0b77/meta)
+    got accepted for publication in [IOP Inverse Problems](https://iopscience.iop.org/journal/0266-5611).
+    This is joint work with many UK colleagues, including [Veronica Corona (mathematics, Cambridge)](http://www.damtp.cam.ac.uk/people/vc324/),
+    Martin Benning (QMUL, London), Lynn Gladden
+    (chemical engineering, Cambridge) and Carola-Bibiane
+    Schönlieb (mathematics, Cambridge).
+- date: 01/2019
+  text: In February, Eric Baruch Gutiérrez Castillo
+    will be joining us from Mexico as a PhD student. He is jointly supervised by [Melina Freitag](https://people.bath.ac.uk/mamamf)
+    and myself.
+- date: 11/2018
+  text: Our paper on [Incorporating Structural Prior Information and Sparsity into EIT using Parallel
+    Level Sets](http://aimsciences.org/article/doi/10.3934/ipi.2019015) got accepted for [Inverse Problems
+    and Imaging](http://aimsciences.org/journal/1930-8337). This is joint work with [Ville Kolehmainen](http://venda.uef.fi/inverse/FrontPage/People/Ville%20Kolehmainen)
+    (Finland) and [Simon Arridge](http://cmic.cs.ucl.ac.uk/staff/simon_arridge/) (UK).
+- date: 11/2018
+  text: Congratulations to my PhD student Ferdia Sherry who won the Best Poster Award at the Cantab Capital
+    Institute for the Mathematics of Information -- Connecting with Industry.
+- date: 10/2018
+  text: '[Evelyn Cueva](https://www.researchgate.net/profile/Evelyn_Cueva) from the University of Chile,
+    Santiago, Chile is visiting us for 5 months.'
+- date: 10/2018
+  text: '[SIAM Optimization](https://www.siam.org/Publications/Journals/SIAM-Journal-on-Optimization-SIOPT)
+    has now published our paper on [Stochastic Primal-Dual Hybrid Gradient Algorithm with Arbitrary Sampling
+    and Imaging Applications](https://epubs.siam.org/doi/abs/10.1137/17M1134834).'
+- date: 09/2018
+  text: I started my new position at the [University of Bath](https://www.bath.ac.uk) as a Prize Fellow of the
+    Institute for Mathematical Innovation.
+- date: 08/2018
+  text: New arxiv preprint available on [Faster PET Reconstruction with Non-Smooth Priors by Randomization
+    and Preconditioning](https://arxiv.org/abs/1808.07150). This is an all UK collaboration with Pawel
+    Markiewicz from UCL and Carola-Bibiane
+    Schönlieb from Cambridge.
+- date: 08/2018
+  text: Our paper on [Stochastic Primal-Dual Hybrid Gradient Algorithm with Arbitrary Sampling and Imaging
+    Applications](https://arxiv.org/abs/1706.04957) has been accepted for publication at [SIAM Optimization](https://www.siam.org/Publications/Journals/SIAM-Journal-on-Optimization-SIOPT).
+- date: 07/2018
+  text: A new preprint on [A geometric integration approach to nonsmooth, nonconvex optimisation](https://arxiv.org/abs/1807.07554)
+    is now available on [arXiv](https://arxiv.org/abs/1807.07554). This is joint work with [Erlend Riis](https://www.maths.cam.ac.uk/erlend-riis),
+    Carola-Bibiane Schönlieb from Cambridge, UK and
+    [Reinout Quispel](https://www.latrobe.edu.au/school-engineering-and-mathematical-sciences/about/our-staff/profile?uname=GRQuispel)
+    from Melbourne, Australia.
+- date: 07/2018
+  text: A python implementation of the Stochastic Primal-Dual Hybrid Gradient Algorithm (SPDHG), see [arXiv](https://arxiv.org/abs/1706.04957),
+    is now available on [github](https://github.com/mehrhardt/spdhg).
+- date: 07/2018
+  text: A new paper on [Enhancing joint reconstruction and segmentation with non-convex Bregman iteration](https://arxiv.org/abs/1807.01660)
+    is out.
+- date: 05/2018
+  text: 'New preprint available on [A geometric integration approach to smooth optimisation: Foundations
+    of the discrete gradient method](https://arxiv.org/abs/1805.06444).'
+- date: 04/2018
+  text: The Stochastic Primal-Dual Hybrid Gradient Algorithm (SPDHG) which was first proposed and analysed
+    in [arXiv](https://arxiv.org/abs/1706.04957) is now available as part of [ODL](https://github.com/odlgroup/odl)
+    on \[github\].
+- date: 03/2018
+  text: I accepted an offer to become a prize fellow
+    with the Institute for Mathematical Innovation at the [University of
+    Bath](http://www.bath.ac.uk/). I am very excited to join them in September 2018.
+- date: 03/2018
+  text: Our paper [Blind image fusion for hyperspectral imaging with the directional total variation](http://iopscience.iop.org/article/10.1088/1361-6420/aaaf63/meta)
+    has been accepted for publication in [Inverse Problems](http://iopscience.iop.org/journal/0266-5611).
+- date: 12/2017
+  text: Our paper on [Fast Quasi-Newton Algorithms for Penalized Reconstruction in Emission Tomography
+    and Further Improvements via Preconditioning](http://ieeexplore.ieee.org/document/8239640/?arnumber=8239640&source=authoralert)
+    has been accepted for publication in IEEE Transactions on Medical Imaging.
+- date: 12/2017
+  text: The software that accompanies our arxiv preprint [Blind Image Fusion for Hyperspectral Imaging
+    with the Directional Total Variation](https://arxiv.org/abs/1710.05705) is now available on [github](https://github.com/mehrhardt/blind_remote_sensing)
+    and gitcam.
+- date: 12/2017
+  text: 'New paper [Choose Your Path Wisely: Gradient Descent in a Bregman Distance Framework](https://arxiv.org/abs/1712.04045)
+    is now available.'
+- date: 11/2017
+  text: 'Our paper on [NiftyPET: A High-Throughput Software Platform for High Quantitative Accuracy and
+    Precision PET Imaging and Analysis](https://cmiclab.cs.ucl.ac.uk/pmarkiew/NiftyPET) has been accepted
+    for publication in the journal of Neuroinformatics.'
+- date: 10/2017
+  text: New paper out on [Blind Image Fusion for Hyperspectral Imaging with the Directional Total Variation](https://arxiv.org/abs/1710.05705).
+- date: 08/2017
+  text: 'A new preprint on Faster PET Reconstruction with a Stochastic Primal-Dual Hybrid Gradient Method
+    is available. I presented it today at [SPIE Optics+Photonics: Wavelets and Sparsity XVII](https://spie.org/OPO/conferencedetails/wavelets-sparsity)
+    in San Diego, USA. The official conference proceedings paper is available [here](https://www.spiedigitallibrary.org/conference-proceedings-of-spie/10394/103941O/Faster-PET-reconstruction-with-a-stochastic-primal-dual-hybrid-gradient/10.1117/12.2272946.full?SSO=1).'
+- date: 06/2017
+  text: New paper out on [Stochastic Primal-Dual Hybrid Gradient Algorithm with Arbitrary Sampling and
+    Imaging Applications](https://arxiv.org/abs/1706.04957) available on [arXiv](https://arxiv.org/abs/1706.04957).
+    This is joint work with Antonin Chambolle, [Peter Richtárik](http://www.maths.ed.ac.uk/~prichtar/)
+    and Carola-Bibiane Schönlieb.
+- date: 06/2017
+  text: I will be giving a lecture course on [Inverse Problems](http://www.damtp.cam.ac.uk/research/cia/teaching/201718lentinvprob.html)
+    with [Lukas Lang](http://www.damtp.cam.ac.uk/people/ll542/) in spring 2018 as part of the Mathematical
+    Tripos at the University of Cambridge.
+- date: 12/2016
+  text: Our preprint on [Gradient descent in a generalised Bregman distance framework](https://arxiv.org/abs/1612.02506)
+    is available on [arXiv](https://arxiv.org/abs/1612.02506).
+- date: 12/2016
+  text: 'Call for papers for the special issue in Inverse Problems on [Joint Reconstruction and Multi-Modality/Multi-Spectral
+    Imaging](http://iopscience.iop.org/journal/0266-5611/page/jointreconstruction), guest editors: Simon
+    Arridge, Martin Burger and myself.'
+- date: 10/2016
+  text: I am giving a lecture course on [Inverse Problems in Imaging](http://www.damtp.cam.ac.uk/research/cia/teaching/2016inverseproblems.html)
+    which is a Part III course of the Mathematical Tripos at the University of Cambridge.
+- date: 10/2016
+  text: I have joined [Jesus College](http://www.jesus.cam.ac.uk/), Cambridge as a senior member (College
+    Post Doctoral Associate).
+- date: 06/2016
+  text: On my way to Oxford where we organize a session at the [European Summer School in Modelling, Analysis
+    and Simulation Crime and Image Processing](https://www.maths.ox.ac.uk/events/conferences/essam-modelling-analysis-and-simulation-crime-and-image-processing)
+    on Inverse Problems in Imaging.

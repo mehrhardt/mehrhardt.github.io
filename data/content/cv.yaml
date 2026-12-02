@@ -1,0 +1,39 @@
+# Curriculum Vitae section. Newest first.
+
+employment:
+- years: since 2026
+  title: Professor
+  place: University of Bath, UK
+- years: 2021 - 2026
+  title: Reader / Associate Professor
+  place: University of Bath, UK
+- years: 2020 - 2023
+  title: Leverhulme Early Career Fellow
+  place: University of Bath, UK
+- years: 2018 - 2021
+  title: Prize Fellow
+  place: University of Bath, UK
+- years: 2016 - 2018
+  title: Postdoctoral Research Associate
+  place: University of Cambridge, UK
+- years: '2015'
+  title: Postdoctoral Research Associate
+  place: University College London, UK
+education:
+- years: 2012 - 2015
+  title: PhD in Medical Imaging
+  place: University College London, UK
+  thesis: Joint Reconstruction for Multi-Modality Imaging with Common Structure
+  thesis_pdf: http://discovery.ucl.ac.uk/1469770/1/2015-07-07_Ehrhardt_PhD_final.pdf
+  thesis_pdf_label: pdf (49 MB)
+  advisors: '[Simon Arridge](http://www0.cs.ucl.ac.uk/staff/s.arridge/), [Kris Thielemans](https://iris.ucl.ac.uk/iris/browse/profile?upi=KTHIE60)'
+- years: 2006 - 2012
+  title: MSc in Industrial Mathematics
+  place: University of Bremen, Germany
+  thesis: Sparsity in Geosciences - Sparse Decomposition for Analysis of Sea Floor Pressure Data
+  thesis_pdf: data/theses/2011_MSc_Ehrhardt.pdf
+  thesis_pdf_label: pdf (5 MB)
+full_cv:
+  file: data/cv/202608_cv.pdf
+  size: <1 MB
+  updated: 08/2026

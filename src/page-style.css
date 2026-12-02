@@ -2,9 +2,6 @@
    Matthias J. Ehrhardt — Academic Website
    ============================================================ */
 
-/* ---------- Fonts ---------- */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@500;600;700&display=swap');
-
 /* ---------- Variables ---------- */
 :root {
   --primary:        #1e3a5f;   /* navy header */
@@ -23,6 +20,11 @@
 
 /* ---------- Reset / Base ---------- */
 *, *::before, *::after { box-sizing: border-box; }
+
+html { font-size: 15px; }
+img { vertical-align: middle; }
+small { font-size: 80%; }
+button { font: inherit; }
 
 html { scroll-behavior: smooth; }
 
@@ -128,73 +130,37 @@ hr {
   padding: calc(var(--nav-height) + 2rem) 1.25rem 3rem;
 }
 
-/* Legacy w3-main override */
-.w3-main {
-  max-width: var(--max-width);
-  margin: 0 auto;
-  padding: calc(var(--nav-height) + 2rem) 1.25rem 3rem;
-}
 
-/* ---------- Section headings (accordion-style) ---------- */
-.section-heading {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
+/* ---------- Collapsible news archive ---------- */
+.my-accordion {
+  font-size: 24px;
+  font-weight: 700;
+  padding: 8px 0;
+  white-space: nowrap;
+  overflow: hidden;
   cursor: pointer;
-  padding: 0.55rem 0.4rem;
   border-radius: var(--radius);
-  border-bottom: 2px solid var(--border);
-  margin-top: 1.8rem;
   transition: background 0.15s;
   user-select: none;
 }
-
-.section-heading:hover { background: var(--bg-alt); }
-
-.section-heading::after {
-  content: "▾";
-  margin-left: auto;
-  font-size: 0.85rem;
-  color: var(--text-muted);
-  transition: transform 0.2s;
-}
-
-.section-heading.collapsed::after { transform: rotate(-90deg); }
-
-/* Legacy accordion class kept for JS compatibility */
-.my-accordion {
-  cursor: pointer;
-  border-radius: var(--radius);
-  transition: background 0.15s;
-  /* override w3-button's side padding so accordion headings align with body text */
-  padding-left: 0 !important;
-  padding-right: 0 !important;
-  display: block !important;
-  width: 100%;
-}
-.my-accordion:hover { background: var(--bg-alt) !important; }
-
-/* Shared title style for large section headings */
-.section-title {
-  color: var(--primary) !important;
-  text-align: left;
-  display: block;
-  width: 100%;
-}
+.my-accordion:hover { background: var(--bg-alt); }
 
 /* ---------- Tables ---------- */
-table.w3-table,
 table {
   border-collapse: collapse;
+  border-spacing: 0;
   width: 100%;
 }
 
 table th, table td {
-  padding: 0.4rem 0.75rem 0.4rem 0;
+  padding: 8px;
+  text-align: left;
   vertical-align: top;
   border-bottom: 1px solid var(--border);
   font-size: 0.95rem;
 }
+
+table th:first-child, table td:first-child { padding-left: 16px; }
 
 table th {
   font-weight: 600;
@@ -203,43 +169,11 @@ table th {
   width: 80px;
 }
 
+.cv-table th { width: 150px; }
 
-/* ---------- Presentation lists ---------- */
-.generated-source {
-  font-size: 0.82rem;
-  color: var(--text-muted);
-  margin: 0 0 0.85rem;
-}
+.full-cv { margin: 1.4rem 0 1.2rem; }
 
-.pub-links {
-  font-size: 0.85rem;
-  color: var(--text-muted);
-}
 
-.pub-links a {
-  display: inline-block;
-  margin-right: 0.35rem;
-  padding: 0.1rem 0.4rem;
-  border: 1px solid var(--border);
-  border-radius: 3px;
-  font-size: 0.78rem;
-  color: var(--accent);
-  text-decoration: none;
-  transition: background 0.1s;
-}
-
-.pub-links a:hover {
-  background: var(--bg-alt);
-  text-decoration: none;
-}
-
-/* news table */
-.news-table th {
-  width: 80px;
-  color: var(--text-muted);
-  font-weight: 500;
-  font-size: 0.88rem;
-}
 
 /* ---------- Intro / profile layout ---------- */
 .intro-grid {
@@ -251,6 +185,15 @@ table th {
 }
 
 .intro-bio { min-width: 0; }
+
+.mission {
+  font-size: 1.12rem;
+  font-weight: 500;
+  color: var(--primary);
+  border-left: 3px solid var(--primary);
+  padding-left: 0.9rem;
+  margin: 0.2rem 0 1.1rem;
+}
 
 .intro-sidebar {
   display: flex;
@@ -307,31 +250,17 @@ table th {
   .group-grid {
     grid-template-columns: 1fr;
   }
-  .group-photo { width: 400px; flex-shrink: 0; }
+  .group-photo { width: 100%; max-width: 400px; flex-shrink: 0; }
 }
 
-/* ---------- Group section layout ---------- */
-.group-section {
-  grid-template-columns: 1fr 240px;
-}
-
-.group-h2 {
-  font-size: 1rem;
-  font-weight: 600;
-  color: var(--navy);
-  margin: 1rem 0 0.25rem;
-  padding: 0;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-}
-
-.compact-list {
+/* ---------- Lists ---------- */
+.compact-list,
+.joining ul {
   margin: 0 0 0.5rem 0;
   font-size: 0.92rem;
   line-height: 1.45;
   padding-left: 2rem;
 }
-
 
 /* ---------- Footer ---------- */
 .site-footer {
@@ -372,7 +301,7 @@ table th {
 
 .footer-social img {
   display: block;
-  width: 24px;
+  width: auto;
   height: 24px;
 }
 
@@ -388,9 +317,6 @@ table th {
   top: calc(-1 * var(--nav-height) - 16px);
   visibility: hidden;
 }
-
-/* override w3.css top bar height */
-.w3-top { height: var(--nav-height) !important; }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 700px) {
@@ -423,60 +349,14 @@ table th {
 
   .nav-links.open a { padding: 0.55rem 0.75rem; }
 
-  .profile-grid {
-    grid-template-columns: 1fr;
-  }
-  .profile-photo { order: -1; }
-  .profile-photo img { width: 90px; }
-
-  .w3-main {
+  .page-main {
     padding: calc(var(--nav-height) + 1rem) 0.85rem 2rem;
   }
 }
 
-/* ---------- Slideshow (index.html) ---------- */
-.mySlides { display: none; }
-
-.slideshow-container {
-  max-width: 900px;
-  position: relative;
-  margin: auto;
-}
-
-.prev, .next {
-  cursor: pointer;
-  width: auto;
-  padding: 10px;
-  color: var(--text);
-  font-weight: bold;
-  font-size: 18px;
-  transition: 0.2s;
-  border-radius: var(--radius);
-  user-select: none;
-}
-
-.prev:hover, .next:hover {
-  background: rgba(0,0,0,0.1);
-}
-
-.dot {
-  cursor: pointer;
-  height: 12px;
-  width: 12px;
-  margin: 0 3px;
-  background-color: var(--border);
-  border-radius: 50%;
-  display: inline-block;
-  transition: background-color 0.3s;
-}
-
-.dot.active, .dot:hover { background-color: var(--accent); }
-
-/* Group pics from index */
-.group_pic { width: 100%; max-width: 120pt; }
 
 /* ---------- Print ---------- */
 @media print {
   .site-nav { display: none; }
-  .w3-main, .page-main { padding-top: 0; }
+  .page-main { padding-top: 0; }
 }

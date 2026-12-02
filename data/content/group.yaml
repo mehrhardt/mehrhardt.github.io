@@ -1,0 +1,71 @@
+# Bath Imaging Group. One Markdown line per person; the order is the order on the page.
+# To move someone to former members, cut their line and paste it under `former`.
+
+photo: data/images/2025b_group.png
+
+lead:
+- '[Matthias J. Ehrhardt](https://mehrhardt.github.io/index.html)'
+postdocs: []  # add entries here; the PostDocs heading appears when the list is not empty
+phd_students:
+- '[Myla Jeyagugan](https://samba.ac.uk/student/myla-jeyagugan-she-her/) (2026-, uncertainty quantification for PET imaging; with
+  [Audrey Repetti](https://hw.ac.uk/profiles/uk/school/macs/faculty/audrey-repetti) (Heriot-Watt),
+  [Daniel Deidda](https://www.npl.co.uk/people/daniel-deidda) (NPL) and [Xavier Loizeau](https://www.linkedin.com/in/xavier-loizeau-phd-8043441b9/) (NPL))'
+- '[Anastasia Doan](https://samba.ac.uk/student/anastasia-doan/) (2025-, AI for image reconstruction algorithms;
+  lead supervisor with [Margaret Duff](https://www.numerical.rl.ac.uk/people/margaret-duff/))'
+- '[Clara Hawkins](https://samba.ac.uk/student/clara-hawkins/) (2024-, multi-modality imaging; lead supervisor
+  with [Paul Quinn](https://scholar.google.co.uk/citations?user=lmN-B-IAAAAJ&hl=en))'
+- '[Amin Sabir](https://samba.ac.uk/student/amin-sabir/) (2024-, machine learning, inverse problems; second
+  supervisor with [Yury Korolev](https://yury-korolev.gitlab.io/))'
+- '[Patrick Fahy](https://www.linkedin.com/in/patrick-fahy/?originalSubdomain=uk) (2023-, learning to
+  optimize; lead supervisor with [Mohammad Golbabaee](https://mgolbabaee.wordpress.com/))'
+former:
+- '[Hok Shing Wong](https://maths4dl.ac.uk/team-member/hok-shing-wong/) (2022-2026, machine learning;
+  part of [EPSRC grant: M4DL](https://maths4dl.ac.uk/); then PDRA at LMU Munich)'
+- '[Pablo Arratia](https://parratia.netlify.app/) (2022-2025, neural fields for dynamic inverse problems;
+  lead supervisor with [Lisa Kreusser](https://www.linkedin.com/in/lisa-maria-kreusser/); then PDRA at Heriot-Watt)'
+- '[Kerstin Lux-Gottschalk](https://www.tue.nl/en/research/researchers/kerstin-lux-gottschalk), TU Eindhoven,
+  Netherlands (visitor, 07/2025-08/2025)'
+- '[Christopher Beekmann](https://research.tue.nl/en/persons/christopher-beekmann), TU Eindhoven, Netherlands
+  (visitor, 07/2025-08/2025)'
+- '[Bart Smets](https://bmnsmets.com/), TU Eindhoven, Netherlands (visitor, 06/2025-07/2025)'
+- '[Mohammad Sadegh Salehi](https://mohammadsadeghsalehi.github.io/) (PhD student 2022-25, machine learning,
+  optimization; lead supervisor with [Subhadip Mukherjee](https://sites.google.com/view/subhadip-mukherjee/home))'
+- '[Seb Scott](https://people.bath.ac.uk/ss2767/) (PhD student 2021-24, bilevel learning; lead supervisor
+  with Silvia Gazzola; then PDRA U Wuerzburg)'
+- '[Eric Baruch Gutiérrez Castillo](https://www.linkedin.com/in/eric-baruch-gutierrez-castillo-570b30124/?originalSubdomain=mx)
+  (PhD student 2019-23, optimisation; lead supervisor; then Financial Systems Software Trainer at Keyteach)'
+- '[Pawel Markiewicz](https://scholar.google.com/citations?user=8EKFtZ4AAAAJ&hl=en) (PostDoc 2022-23,
+  optimisation, PET imaging; part of [EPSRC grant: PET++](https://petpp.github.io/); then senior lecturer
+  at London Southbank University)'
+- '[Margaret Duff](http://people.bath.ac.uk/magd21/) (PhD student 2019-23, machine learning, imaging;
+  lead supervisor with [Neill Campbell](http://cs.bath.ac.uk/~nc537/); then researcher at STFC)'
+- '[Marco Mauritz](https://www.uni-muenster.de/AMM/num/wirth/people/Mauritz/index.html), University of
+  Muenster, Germany (visitor, 11/2022-01/2023)'
+- '[Claire Delplancke](https://clairedelplancke.github.io/) (PostDoc 2020-22, optimisation, PET imaging,
+  part of [EPSRC grant: PET++](https://petpp.github.io/); then research engineer at EDF)'
+- 'Jarrod Williams (PostDoc 2019-21, machine
+  learning, imaging, part of Faraday grant: Imaging Dynamic Electrochemical Interfaces;
+  then PostDoc in computer science at Bath)'
+- '[Ferdia Sherry](https://www.maths.cam.ac.uk/postgrad/cca/people/fs436.html) (PhD student 2016-21 in
+  Cambridge, machine learning, imaging, co-supervisor with Carola-Bibiane Schönlieb;
+  then PostDoc in Cambridge)'
+- '[Alessandro Perelli](https://www.dtu.dk/english/service/phonebook/person?id=136288&tab=2&qt=dtupublicationquery),
+  Technical University of Denmark (visitor, 09/2019)'
+- Samual Cortinhas, summer student (funded by LMS and IMI) (06-07/2019, magnetic resonance fingerprinting;
+  then Part III in mathematics at Cambridge)
+- '[Konstantin Mishchenko](https://konstmish.github.io/), KAUST, Saudi Arabia (visitor, 06/2019)'
+- '[Evelyn Cueva](https://www.researchgate.net/profile/Evelyn_Cueva), University of Chile, Santiago, Chile
+  (visitor, 11/2018-03/2019)'
+- Georg Maierhofer, summer student (funded by LMS), Cambridge (06-08/2016, sampling for MRI, with Martin
+  Benning and Carola-Bibiane Schönlieb;
+  then PhD student at Cambridge)
+- 'Chris Irving, summer student (funded by SUROP), Cambridge (06-08/2016, public outreach: image fusion
+  photobox; with Martin Benning, Veronica
+  Corona and Carola-Bibiane Schönlieb;
+  then PhD student at Oxford)'
+- 'Emile Okada, summer student (funded by SUROP), Cambridge (06-08/2016, public outreach: shadow tomography;
+  with Martin Benning, Veronica Corona
+  and Carola-Bibiane Schönlieb; then PhD student at
+  Oxford)'
+# - Varun Chhabra, master student (10/2018-04/2019, machine learning)
+# - Alice Smiddy, master student (10/2018-02/2019, machine learning)

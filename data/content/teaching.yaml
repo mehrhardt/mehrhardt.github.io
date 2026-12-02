@@ -1,0 +1,38 @@
+# Teaching, grouped by university, newest first.
+
+- university: University of Bath, UK
+  courses:
+  - years: 2025/26
+    text: Numerical Linear Algebra, Lecturer
+    links:
+    - label: course description
+      url: https://www.bath.ac.uk/catalogues/2025-2026/ma/MA32065.html
+  - years: 2024/25
+    text: Numerical Linear Algebra, Lecturer
+    links:
+    - label: course description
+      url: https://www.bath.ac.uk/catalogues/2024-2025/ma/MA30051.html
+  - years: 2023/24
+    text: Numerical Linear Algebra, Lecturer
+    links:
+    - label: course description
+      url: https://www.bath.ac.uk/catalogues/2023-2024/ma/MA30051.html
+  - years: 2022/23
+    text: Numerical Linear Algebra, Lecturer
+    links:
+    - label: course description
+      url: https://www.bath.ac.uk/catalogues/2022-2023/ma/MA30051.html
+- university: University of Cambridge, UK
+  courses:
+  - years: 2017/18
+    text: '[Inverse Problems](http://www.damtp.cam.ac.uk/research/cia/teaching/201718lentinvprob.html)
+      (Mathematical Tripos Part III), Lecturer'
+    links:
+    - label: lecture notes
+      url: data/teaching/201803_lecture_notes_invprob.pdf
+  - years: 2016/17
+    text: '[Inverse Problems in Imaging](http://www.damtp.cam.ac.uk/research/cia/teaching/2016inverseproblems.html)
+      (Mathematical Tripos Part III), Lecturer'
+    links:
+    - label: lecture notes
+      url: data/teaching/201611_lecture_notes_invprob.pdf

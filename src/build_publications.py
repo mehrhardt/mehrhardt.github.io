@@ -3,11 +3,11 @@
 build_publications.py
 =====================
 Reads BibTeX files and writes generated HTML fragments to:
-    data/generated/publications.html
-    data/generated/presentations.html
+    generated/publications.html
+    generated/presentations.html
 
-Usage:
-    python build_publications.py
+Usage (from the site folder; python src/build.py also runs this):
+    python src/build_publications.py
 """
 
 import html
@@ -17,11 +17,12 @@ import re
 import bibtexparser
 from bibtexparser.bparser import BibTexParser
 
-LOCAL_BIB_DIR = pathlib.Path("data/bib")
+ROOT = pathlib.Path(__file__).resolve().parent.parent  # the site folder
+LOCAL_BIB_DIR = ROOT / "data" / "bib"
 LEGACY_BIB_DIR = pathlib.Path("/Users/me549/Library/CloudStorage/OneDrive-UniversityofBath/MyOneDrive/personal/cv/latex/bib")
 CV_TEX_FILE = pathlib.Path("/Users/me549/Library/CloudStorage/OneDrive-UniversityofBath/MyOneDrive/personal/cv/latex/cv.tex")
-PUBLICATIONS_OUTPUT_FILE = pathlib.Path("data/generated/publications.html")
-PRESENTATIONS_OUTPUT_FILE = pathlib.Path("data/generated/presentations.html")
+PUBLICATIONS_OUTPUT_FILE = ROOT / "generated" / "publications.html"
+PRESENTATIONS_OUTPUT_FILE = ROOT / "generated" / "presentations.html"
 
 PUBLICATION_SECTION_FILES = {
     "Peer-Reviewed Publications": ["journals.bib", "proceedings.bib", "bookchapters.bib"],

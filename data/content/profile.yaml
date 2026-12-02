@@ -1,0 +1,39 @@
+# Personal details, the About me text and the footer links.
+# Text fields use Markdown: [link text](https://...), **bold**, *italic*.
+
+name: Matthias J. Ehrhardt
+mission: 'My mission is to advance scientific imaging through mathematics: developing the theory and algorithms
+  that turn measured data into reliable images.'
+bio: |
+  I am a Professor of Mathematics at the [University of Bath](https://www.bath.ac.uk), specialising in the mathematics of imaging, inverse problems and machine learning. My research develops mathematical theory and algorithms for image reconstruction and data analysis, with applications in medical imaging (PET, MRI, CT), materials science and beyond. Key themes are:
+
+  - Optimization: Specialising in stochastic optimization for large-scale inverse problems.
+  - Machine Learning: Integrating machine learning techniques into variational regularization for imaging.
+  - Inverse Problems: Solving mathematical models where the goal is to determine the internal properties of a system from observed data.
+  - Medical Imaging: Developing algorithms for faster and more accurate image reconstruction, such as in PET scans.
+
+  I am the deputy director of the [EPSRC Programme Grant on the Mathematics for Deep Learning](https://maths4dl.ac.uk/), co-investigator of the [EPSRC Centre for Doctoral Training in Statistical Applied Mathematics based at the University of Bath (SAMBa)](https://samba.ac.uk/) and heading the [Bath Imaging Group](#group). I am also a fellow of the [Institute for Mathematical Innovation](https://imibath.ac.uk/). See [CV](#cv) for more details.
+photo: data/images/Matthias_Ehrhardt_600x400.jpg
+email: m.ehrhardt@bath.ac.uk
+address:
+- 'Office: 4 West, 4.12'
+- University of Bath
+- Bath BA2 7JU
+- United Kingdom
+social:
+- name: LinkedIn
+  url: http://uk.linkedin.com/pub/matthias-j-ehrhardt/89/193/b61/
+  icon: data/images/linkedin_40x40_black.png
+- name: ResearchGate
+  url: https://www.researchgate.net/profile/Matthias_Ehrhardt2?ev=hdr_xprf
+  icon: data/images/researchgate_40x40_black.png
+- name: ORCID
+  url: http://orcid.org/0000-0001-8523-353X
+  icon: data/images/orcid_40x40_black.png
+- name: GitHub
+  url: https://github.com/mehrhardt
+  icon: data/images/github_40x40_black.png
+- name: Google Scholar
+  url: https://scholar.google.co.uk/citations?user=dkbrSccAAAAJ&hl=en
+  icon: data/images/google_40x117_black.png
+copyright_since: 2014
